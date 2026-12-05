@@ -1,6516 +1,6 @@
 {
-  "fetchedAt": "2026-11-28T17:03:38.471Z",
+  "fetchedAt": "2026-12-05T17:22:15.793Z",
   "results": [
-    {
-      "raceId": 7030301,
-      "netKeibaRaceId": "202607030301",
-      "raceName": "2歳未勝利",
-      "raceNumber": 1,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 7,
-          "horse": "マンナット",
-          "odds": 4.4
-        },
-        {
-          "position": 2,
-          "horseNumber": 1,
-          "horse": "エンルートフライト",
-          "odds": 2
-        },
-        {
-          "position": 3,
-          "horseNumber": 8,
-          "horse": "ハルカカナタ",
-          "odds": 24.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 10,
-          "horse": "ホットロッドハート",
-          "odds": 27.6
-        },
-        {
-          "position": 5,
-          "horseNumber": 4,
-          "horse": "ディープナイト",
-          "odds": 41.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 11,
-          "horse": "メモリアデルレ",
-          "odds": 11.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 2,
-          "horse": "ブラックミューズ",
-          "odds": 4.8
-        },
-        {
-          "position": 8,
-          "horseNumber": 6,
-          "horse": "ピュアノーブル",
-          "odds": 41.3
-        },
-        {
-          "position": 9,
-          "horseNumber": 5,
-          "horse": "レイデアルマス",
-          "odds": 10.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 3,
-          "horse": "プッシュザリミット",
-          "odds": 196.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 9,
-          "horse": "ゴルディアス",
-          "odds": 73.6
-        }
-      ]
-    },
-    {
-      "raceId": 7030302,
-      "netKeibaRaceId": "202607030302",
-      "raceName": "2歳未勝利",
-      "raceNumber": 2,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 7,
-          "horse": "オーリエイト",
-          "odds": 1.4
-        },
-        {
-          "position": 2,
-          "horseNumber": 11,
-          "horse": "ソリドゥス",
-          "odds": 11
-        },
-        {
-          "position": 3,
-          "horseNumber": 2,
-          "horse": "ボビーザグレート",
-          "odds": 17.6
-        },
-        {
-          "position": 4,
-          "horseNumber": 12,
-          "horse": "ジュンヴァグネル",
-          "odds": 26.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 3,
-          "horse": "ダノンアズール",
-          "odds": 5.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 4,
-          "horse": "ゴールドシューター",
-          "odds": 136.3
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "バミューダブーケ",
-          "odds": 29.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 6,
-          "horse": "ダヌラーサナ",
-          "odds": 8.1
-        },
-        {
-          "position": 9,
-          "horseNumber": 9,
-          "horse": "ルガルデ",
-          "odds": 105.6
-        },
-        {
-          "position": 10,
-          "horseNumber": 1,
-          "horse": "ドリームオブコージ",
-          "odds": 121.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 10,
-          "horse": "ミリオンカラー",
-          "odds": 36.5
-        },
-        {
-          "position": 12,
-          "horseNumber": 8,
-          "horse": "アンナモエ",
-          "odds": 216.9
-        }
-      ]
-    },
-    {
-      "raceId": 7030303,
-      "netKeibaRaceId": "202607030303",
-      "raceName": "2歳新馬",
-      "raceNumber": 3,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 5,
-          "horse": "ビンチャリ",
-          "odds": 7.9
-        },
-        {
-          "position": 2,
-          "horseNumber": 8,
-          "horse": "インティサール",
-          "odds": 4
-        },
-        {
-          "position": 3,
-          "horseNumber": 2,
-          "horse": "ワンキャンパス",
-          "odds": 209.7
-        },
-        {
-          "position": 4,
-          "horseNumber": 7,
-          "horse": "サルーミアモール",
-          "odds": 12.6
-        },
-        {
-          "position": 5,
-          "horseNumber": 3,
-          "horse": "パルフェクシオン",
-          "odds": 2.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 6,
-          "horse": "ジーティーハルカゼ",
-          "odds": 24.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 4,
-          "horse": "リムリックアイル",
-          "odds": 4.1
-        },
-        {
-          "position": 8,
-          "horseNumber": 9,
-          "horse": "マイフレダ",
-          "odds": 82.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "ドリームリボン",
-          "odds": 80.8
-        },
-        {
-          "position": 10,
-          "horseNumber": 12,
-          "horse": "ウルウノマーズ",
-          "odds": 153
-        },
-        {
-          "position": 11,
-          "horseNumber": 1,
-          "horse": "クリノライジング",
-          "odds": 57.9
-        },
-        {
-          "position": 12,
-          "horseNumber": 11,
-          "horse": "カラスアゲハ",
-          "odds": 81.4
-        }
-      ]
-    },
-    {
-      "raceId": 7030304,
-      "netKeibaRaceId": "202607030304",
-      "raceName": "3歳未勝利",
-      "raceNumber": 4,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 13,
-          "horse": "マイコンプリート",
-          "odds": 1.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 7,
-          "horse": "クールドリオン",
-          "odds": 10.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 10,
-          "horse": "テイエムプレミラン",
-          "odds": 83.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 16,
-          "horse": "ナムラヴンダー",
-          "odds": 7.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 4,
-          "horse": "ヴィスメンティス",
-          "odds": 11.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "ジュンヴァッテッド",
-          "odds": 511.9
-        },
-        {
-          "position": 7,
-          "horseNumber": 11,
-          "horse": "パシフィックドーン",
-          "odds": 12.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 12,
-          "horse": "チュオンソン",
-          "odds": 143.3
-        },
-        {
-          "position": 9,
-          "horseNumber": 15,
-          "horse": "レイアン",
-          "odds": 172.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 3,
-          "horse": "プロスト",
-          "odds": 24.6
-        },
-        {
-          "position": 11,
-          "horseNumber": 1,
-          "horse": "タイセイグローバル",
-          "odds": 109.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 14,
-          "horse": "マテンロウルクス",
-          "odds": 309.6
-        },
-        {
-          "position": 13,
-          "horseNumber": 9,
-          "horse": "サンタカタリナ",
-          "odds": 37.3
-        },
-        {
-          "position": 14,
-          "horseNumber": 8,
-          "horse": "スクランプシャス",
-          "odds": 5.8
-        },
-        {
-          "position": 15,
-          "horseNumber": 2,
-          "horse": "アメジストブリエ",
-          "odds": 140.8
-        },
-        {
-          "position": 16,
-          "horseNumber": 6,
-          "horse": "カパルア",
-          "odds": 107.4
-        }
-      ]
-    },
-    {
-      "raceId": 7030305,
-      "netKeibaRaceId": "202607030305",
-      "raceName": "3歳未勝利",
-      "raceNumber": 5,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 10,
-          "horse": "ビクスバイト",
-          "odds": 2.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 4,
-          "horse": "コスモフィレンツェ",
-          "odds": 3.8
-        },
-        {
-          "position": 3,
-          "horseNumber": 8,
-          "horse": "ゴールデンテティス",
-          "odds": 7.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "パンキー",
-          "odds": 9.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 1,
-          "horse": "ワンダーデリエール",
-          "odds": 7.3
-        },
-        {
-          "position": 6,
-          "horseNumber": 2,
-          "horse": "リアライズアリス",
-          "odds": 10.6
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "クランズクラウン",
-          "odds": 11.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 7,
-          "horse": "スリーキズナヒメ",
-          "odds": 135.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 12,
-          "horse": "クラリノ",
-          "odds": 174
-        },
-        {
-          "position": 10,
-          "horseNumber": 13,
-          "horse": "プリティウーマン",
-          "odds": 350.7
-        },
-        {
-          "position": 11,
-          "horseNumber": 11,
-          "horse": "ラピス",
-          "odds": 40.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 9,
-          "horse": "ウインリーブル",
-          "odds": 107.5
-        },
-        {
-          "position": 13,
-          "horseNumber": 3,
-          "horse": "サンスベリア",
-          "odds": 339.6
-        }
-      ]
-    },
-    {
-      "raceId": 7030306,
-      "netKeibaRaceId": "202607030306",
-      "raceName": "清洲特別",
-      "raceNumber": 6,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 1,
-          "horse": "フィドルファドル",
-          "odds": 4
-        },
-        {
-          "position": 2,
-          "horseNumber": 11,
-          "horse": "アオイレーギーナ",
-          "odds": 10.3
-        },
-        {
-          "position": 3,
-          "horseNumber": 6,
-          "horse": "ダノンモンテローザ",
-          "odds": 13.3
-        },
-        {
-          "position": 4,
-          "horseNumber": 4,
-          "horse": "シルフズミスチーフ",
-          "odds": 3.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 2,
-          "horse": "ザウリ",
-          "odds": 45.1
-        },
-        {
-          "position": 6,
-          "horseNumber": 8,
-          "horse": "ブルーノート",
-          "odds": 124.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 10,
-          "horse": "リードプリンシパル",
-          "odds": 97.1
-        },
-        {
-          "position": 8,
-          "horseNumber": 3,
-          "horse": "オコタンペ",
-          "odds": 24.1
-        },
-        {
-          "position": 9,
-          "horseNumber": 5,
-          "horse": "ルクスレイモンド",
-          "odds": 3.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 13,
-          "horse": "ゲーベル",
-          "odds": 46.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 9,
-          "horse": "シアター",
-          "odds": 69.5
-        },
-        {
-          "position": 12,
-          "horseNumber": 7,
-          "horse": "ローマンレイク",
-          "odds": 82.9
-        },
-        {
-          "position": 13,
-          "horseNumber": 12,
-          "horse": "バッハアルプゼー",
-          "odds": 6.8
-        }
-      ]
-    },
-    {
-      "raceId": 7030307,
-      "netKeibaRaceId": "202607030307",
-      "raceName": "長篠S",
-      "raceNumber": 7,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 4,
-          "horse": "ブルクトーア",
-          "odds": 23
-        },
-        {
-          "position": 2,
-          "horseNumber": 5,
-          "horse": "チャンネルトンネル",
-          "odds": 5.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 1,
-          "horse": "ボンヌソワレ",
-          "odds": 4.6
-        },
-        {
-          "position": 4,
-          "horseNumber": 14,
-          "horse": "ガンマジーティーピ",
-          "odds": 9.4
-        },
-        {
-          "position": 5,
-          "horseNumber": 10,
-          "horse": "ポッドロワール",
-          "odds": 2.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 6,
-          "horse": "セシリエプラージュ",
-          "odds": 32.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 2,
-          "horse": "ロードマイライフ",
-          "odds": 41.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 13,
-          "horse": "ユハンヌス",
-          "odds": 19.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 12,
-          "horse": "ポエットリー",
-          "odds": 60.2
-        },
-        {
-          "position": 10,
-          "horseNumber": 15,
-          "horse": "ユウファラオ",
-          "odds": 9.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 7,
-          "horse": "コト",
-          "odds": 31.4
-        },
-        {
-          "position": 12,
-          "horseNumber": 3,
-          "horse": "ビップジーニー",
-          "odds": 78.5
-        },
-        {
-          "position": 13,
-          "horseNumber": 8,
-          "horse": "ダークエクリプス",
-          "odds": 163.4
-        },
-        {
-          "position": 14,
-          "horseNumber": 11,
-          "horse": "フライングブレード",
-          "odds": 98
-        },
-        {
-          "position": 15,
-          "horseNumber": 9,
-          "horse": "モジャーリオ",
-          "odds": 23
-        }
-      ]
-    },
-    {
-      "raceId": 7030308,
-      "netKeibaRaceId": "202607030308",
-      "raceName": "桑名特別",
-      "raceNumber": 8,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 6,
-          "horse": "トライアンフパス",
-          "odds": 4.1
-        },
-        {
-          "position": 2,
-          "horseNumber": 4,
-          "horse": "アムールリーベ",
-          "odds": 24.4
-        },
-        {
-          "position": 3,
-          "horseNumber": 9,
-          "horse": "エーデルヴェーグ",
-          "odds": 5.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 8,
-          "horse": "キャッスルレイク",
-          "odds": 11.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 1,
-          "horse": "カウンティフェア",
-          "odds": 35.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 3,
-          "horse": "サロニコス",
-          "odds": 53.8
-        },
-        {
-          "position": 7,
-          "horseNumber": 14,
-          "horse": "ダガーリング",
-          "odds": 2.6
-        },
-        {
-          "position": 8,
-          "horseNumber": 2,
-          "horse": "ツーネサーン",
-          "odds": 16.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "ワンコールアウェイ",
-          "odds": 9.9
-        },
-        {
-          "position": 10,
-          "horseNumber": 11,
-          "horse": "アスクキングコング",
-          "odds": 142.8
-        },
-        {
-          "position": 11,
-          "horseNumber": 7,
-          "horse": "リアライズ",
-          "odds": 13.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 5,
-          "horse": "サクラオーラ",
-          "odds": 84.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 12,
-          "horse": "サヴァビアン",
-          "odds": 342.5
-        },
-        {
-          "position": 14,
-          "horseNumber": 13,
-          "horse": "モンテディアーナ",
-          "odds": 100.1
-        }
-      ]
-    },
-    {
-      "raceId": 7030309,
-      "netKeibaRaceId": "202607030309",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 9,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 4,
-          "horse": "セレーノ",
-          "odds": 3.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 5,
-          "horse": "クラテロス",
-          "odds": 8.6
-        },
-        {
-          "position": 3,
-          "horseNumber": 1,
-          "horse": "ラグナトーレ",
-          "odds": 28.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "ラテライト",
-          "odds": 9.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 7,
-          "horse": "リアンクトワ",
-          "odds": 24.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 9,
-          "horse": "メイショウアカリ",
-          "odds": 2.9
-        },
-        {
-          "position": 7,
-          "horseNumber": 2,
-          "horse": "ブラッドムーン",
-          "odds": 15.8
-        },
-        {
-          "position": 8,
-          "horseNumber": 8,
-          "horse": "シエーナカラー",
-          "odds": 4.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 3,
-          "horse": "コンテナライン",
-          "odds": 29.5
-        }
-      ]
-    },
-    {
-      "raceId": 7030310,
-      "netKeibaRaceId": "202607030310",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 10,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 16,
-          "horse": "ジャンヌドゥレーヴ",
-          "odds": 5.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 4,
-          "horse": "タイニーワンダー",
-          "odds": 2.4
-        },
-        {
-          "position": 3,
-          "horseNumber": 7,
-          "horse": "ウォーターパラディ",
-          "odds": 43.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "ジューンセクレタ",
-          "odds": 5.5
-        },
-        {
-          "position": 5,
-          "horseNumber": 1,
-          "horse": "ワイドグンサ",
-          "odds": 8.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 14,
-          "horse": "ハンザキ",
-          "odds": 87.8
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "メイショウサトノヒ",
-          "odds": 120.4
-        },
-        {
-          "position": 8,
-          "horseNumber": 3,
-          "horse": "ハッピーラブソング",
-          "odds": 194.4
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "リンゲルブルーメ",
-          "odds": 19.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 15,
-          "horse": "タイセイレグノ",
-          "odds": 70.7
-        },
-        {
-          "position": 11,
-          "horseNumber": 2,
-          "horse": "パヴィーア",
-          "odds": 16.6
-        },
-        {
-          "position": 12,
-          "horseNumber": 5,
-          "horse": "ヴィヴァシャス",
-          "odds": 156.1
-        },
-        {
-          "position": 13,
-          "horseNumber": 11,
-          "horse": "アルプスオジョー",
-          "odds": 24
-        },
-        {
-          "position": 14,
-          "horseNumber": 12,
-          "horse": "マダムカマラード",
-          "odds": 13.7
-        },
-        {
-          "position": 15,
-          "horseNumber": 13,
-          "horse": "グランメドウ",
-          "odds": 25.1
-        },
-        {
-          "position": 16,
-          "horseNumber": 9,
-          "horse": "ピョイットハレルヤ",
-          "odds": 32.4
-        }
-      ]
-    },
-    {
-      "raceId": 7030311,
-      "netKeibaRaceId": "202607030311",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 11,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 9,
-          "horse": "ヴォーカライズ",
-          "odds": 2.8
-        },
-        {
-          "position": 2,
-          "horseNumber": 4,
-          "horse": "リアンマヒナ",
-          "odds": 5.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 2,
-          "horse": "エンベッカ",
-          "odds": 48.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "レッドリガーレ",
-          "odds": 34.1
-        },
-        {
-          "position": 5,
-          "horseNumber": 12,
-          "horse": "グローブアマランス",
-          "odds": 17.8
-        },
-        {
-          "position": 6,
-          "horseNumber": 10,
-          "horse": "エイズルブルーム",
-          "odds": 31.2
-        },
-        {
-          "position": 7,
-          "horseNumber": 11,
-          "horse": "ギザキズラヴ",
-          "odds": 139.3
-        },
-        {
-          "position": 8,
-          "horseNumber": 8,
-          "horse": "フレイムスター",
-          "odds": 40.7
-        },
-        {
-          "position": 9,
-          "horseNumber": 3,
-          "horse": "ファルカータ",
-          "odds": 2.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 13,
-          "horse": "リオンプライム",
-          "odds": 199.9
-        },
-        {
-          "position": 11,
-          "horseNumber": 1,
-          "horse": "オーバースタンド",
-          "odds": 15.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 5,
-          "horse": "メイショウビストロ",
-          "odds": 36.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 7,
-          "horse": "チャンピオンロード",
-          "odds": 180.7
-        }
-      ]
-    },
-    {
-      "raceId": 7030312,
-      "netKeibaRaceId": "202607030312",
-      "raceName": "3歳未勝利",
-      "raceNumber": 12,
-      "date": "2026-08-29",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 12,
-          "horse": "トラッドロア",
-          "odds": 36.6
-        },
-        {
-          "position": 2,
-          "horseNumber": 3,
-          "horse": "タガノランパート",
-          "odds": 4.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 2,
-          "horse": "ゴールデンドラゴン",
-          "odds": 3.3
-        },
-        {
-          "position": 4,
-          "horseNumber": 1,
-          "horse": "クロレ",
-          "odds": 5.6
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "メイショウハーブス",
-          "odds": 11.7
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "シャイニングスター",
-          "odds": 16.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 13,
-          "horse": "サマーナジュム",
-          "odds": 51.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 14,
-          "horse": "メイショウジンソウ",
-          "odds": 30.9
-        },
-        {
-          "position": 9,
-          "horseNumber": 4,
-          "horse": "クリコバロー",
-          "odds": 28.9
-        },
-        {
-          "position": 10,
-          "horseNumber": 9,
-          "horse": "クロームクロス",
-          "odds": 49.5
-        },
-        {
-          "position": 11,
-          "horseNumber": 8,
-          "horse": "シホノグラツィア",
-          "odds": 5.4
-        },
-        {
-          "position": 12,
-          "horseNumber": 6,
-          "horse": "ブクブクー",
-          "odds": 22.9
-        },
-        {
-          "position": 13,
-          "horseNumber": 7,
-          "horse": "ベルラフィネ",
-          "odds": 111
-        },
-        {
-          "position": 14,
-          "horseNumber": 10,
-          "horse": "ガラード",
-          "odds": 62.5
-        }
-      ]
-    },
-    {
-      "raceId": 4030301,
-      "netKeibaRaceId": "202604030301",
-      "raceName": "3歳以上障害未勝利",
-      "raceNumber": 1,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 6,
-          "horse": "リッケンバッカー",
-          "odds": 6.4
-        },
-        {
-          "position": 2,
-          "horseNumber": 1,
-          "horse": "ウインシュクラン",
-          "odds": 5.5
-        },
-        {
-          "position": 3,
-          "horseNumber": 10,
-          "horse": "オリンポスカズマ",
-          "odds": 10.4
-        },
-        {
-          "position": 4,
-          "horseNumber": 9,
-          "horse": "フォーディアライフ",
-          "odds": 3.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "ラパンラピッド",
-          "odds": 3.3
-        },
-        {
-          "position": 6,
-          "horseNumber": 4,
-          "horse": "アスクアットバット",
-          "odds": 80.9
-        },
-        {
-          "position": 7,
-          "horseNumber": 2,
-          "horse": "ホウオウサンデー",
-          "odds": 7.6
-        },
-        {
-          "position": 8,
-          "horseNumber": 8,
-          "horse": "エナジーグラン",
-          "odds": 28.1
-        },
-        {
-          "position": 9,
-          "horseNumber": 5,
-          "horse": "ワールドシリーズ",
-          "odds": 112.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 7,
-          "horse": "マイネルニコラス",
-          "odds": 20.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 3,
-          "horse": "コスモグラニット",
-          "odds": 51.7
-        },
-        {
-          "position": 12,
-          "horseNumber": 12,
-          "horse": "バダジェフスカ",
-          "odds": 107.5
-        }
-      ]
-    },
-    {
-      "raceId": 4030302,
-      "netKeibaRaceId": "202604030302",
-      "raceName": "3歳未勝利",
-      "raceNumber": 2,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 11,
-          "horse": "アデルフィー",
-          "odds": 4.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 15,
-          "horse": "カシマライフウ",
-          "odds": 3.6
-        },
-        {
-          "position": 3,
-          "horseNumber": 7,
-          "horse": "ゴールドプレイヤー",
-          "odds": 3.7
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "ガードオブオナー",
-          "odds": 4
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "オウケンサクラコ",
-          "odds": 22.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 10,
-          "horse": "マーゴットライズ",
-          "odds": 18
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "エターナルホープ",
-          "odds": 17
-        },
-        {
-          "position": 8,
-          "horseNumber": 3,
-          "horse": "ネイティヴプライド",
-          "odds": 26
-        },
-        {
-          "position": 9,
-          "horseNumber": 14,
-          "horse": "ハチマン",
-          "odds": 461.4
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "ダイヒョウカーク",
-          "odds": 125
-        },
-        {
-          "position": 11,
-          "horseNumber": 2,
-          "horse": "オーパパ",
-          "odds": 209.7
-        },
-        {
-          "position": 12,
-          "horseNumber": 1,
-          "horse": "ロマンス",
-          "odds": 68.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 13,
-          "horse": "バターショコラ",
-          "odds": 173.7
-        },
-        {
-          "position": 14,
-          "horseNumber": 5,
-          "horse": "プリヴィマーク",
-          "odds": 184
-        },
-        {
-          "position": 15,
-          "horseNumber": 12,
-          "horse": "ヌビアン",
-          "odds": 151.2
-        }
-      ]
-    },
-    {
-      "raceId": 4030303,
-      "netKeibaRaceId": "202604030303",
-      "raceName": "2歳未勝利",
-      "raceNumber": 3,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 11,
-          "horse": "キムケンシーサー",
-          "odds": 13.3
-        },
-        {
-          "position": 2,
-          "horseNumber": 6,
-          "horse": "ホウオウビリーヴ",
-          "odds": 5.5
-        },
-        {
-          "position": 3,
-          "horseNumber": 2,
-          "horse": "ノルトハウゼン",
-          "odds": 4.6
-        },
-        {
-          "position": 4,
-          "horseNumber": 8,
-          "horse": "アウアリイ",
-          "odds": 3.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "パープルタウン",
-          "odds": 23.7
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "アルアンダルス",
-          "odds": 44
-        },
-        {
-          "position": 7,
-          "horseNumber": 4,
-          "horse": "ビスクヴィート",
-          "odds": 211.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 10,
-          "horse": "サウンドシェリー",
-          "odds": 2.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 3,
-          "horse": "ルクスマグナ",
-          "odds": 49.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 7,
-          "horse": "レーゲンシャウアー",
-          "odds": 524
-        }
-      ]
-    },
-    {
-      "raceId": 4030304,
-      "netKeibaRaceId": "202604030304",
-      "raceName": "2歳新馬",
-      "raceNumber": 4,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 4,
-          "horse": "エクラドリオン",
-          "odds": 1.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 2,
-          "horse": "ジェイエルキール",
-          "odds": 135.2
-        },
-        {
-          "position": 3,
-          "horseNumber": 10,
-          "horse": "レッドアバンドーネ",
-          "odds": 8.9
-        },
-        {
-          "position": 4,
-          "horseNumber": 18,
-          "horse": "ショウナンワンパク",
-          "odds": 20.1
-        },
-        {
-          "position": 5,
-          "horseNumber": 12,
-          "horse": "セレスティナ",
-          "odds": 7.5
-        },
-        {
-          "position": 6,
-          "horseNumber": 13,
-          "horse": "イントリー",
-          "odds": 16.2
-        },
-        {
-          "position": 7,
-          "horseNumber": 16,
-          "horse": "ホワイトホール",
-          "odds": 68.8
-        },
-        {
-          "position": 8,
-          "horseNumber": 14,
-          "horse": "イデアモッコス",
-          "odds": 236
-        },
-        {
-          "position": 9,
-          "horseNumber": 11,
-          "horse": "アヴァンデセール",
-          "odds": 61
-        },
-        {
-          "position": 10,
-          "horseNumber": 1,
-          "horse": "ポケットブック",
-          "odds": 257.1
-        },
-        {
-          "position": 11,
-          "horseNumber": 3,
-          "horse": "クラウンロムパイア",
-          "odds": 315.4
-        },
-        {
-          "position": 12,
-          "horseNumber": 9,
-          "horse": "ニシノムホウモノ",
-          "odds": 22.5
-        },
-        {
-          "position": 13,
-          "horseNumber": 6,
-          "horse": "ヨツバ",
-          "odds": 208.1
-        },
-        {
-          "position": 14,
-          "horseNumber": 15,
-          "horse": "コメットサン",
-          "odds": 9.9
-        },
-        {
-          "position": 15,
-          "horseNumber": 7,
-          "horse": "タワーウマザンマイ",
-          "odds": 40.2
-        },
-        {
-          "position": 16,
-          "horseNumber": 8,
-          "horse": "チョトツモウシン",
-          "odds": 216.1
-        },
-        {
-          "position": 17,
-          "horseNumber": 17,
-          "horse": "モチロンコクラ",
-          "odds": 293.6
-        },
-        {
-          "position": 18,
-          "horseNumber": 5,
-          "horse": "ショウナンバッカス",
-          "odds": 134.5
-        }
-      ]
-    },
-    {
-      "raceId": 4030305,
-      "netKeibaRaceId": "202604030305",
-      "raceName": "3歳未勝利",
-      "raceNumber": 5,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 7,
-          "horse": "ヤマメホープ",
-          "odds": 2.8
-        },
-        {
-          "position": 2,
-          "horseNumber": 13,
-          "horse": "ゴールドエンバー",
-          "odds": 18.4
-        },
-        {
-          "position": 3,
-          "horseNumber": 9,
-          "horse": "ゾネブルーム",
-          "odds": 4.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 4,
-          "horse": "ブリックアブラック",
-          "odds": 95.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 15,
-          "horse": "アンヴデット",
-          "odds": 17.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 2,
-          "horse": "イクオクコウネン",
-          "odds": 4.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 10,
-          "horse": "アルティマローネ",
-          "odds": 39.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 5,
-          "horse": "ピクシーゲイル",
-          "odds": 416.4
-        },
-        {
-          "position": 9,
-          "horseNumber": 11,
-          "horse": "キコリータ",
-          "odds": 12.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 3,
-          "horse": "レイランディ",
-          "odds": 105.8
-        },
-        {
-          "position": 11,
-          "horseNumber": 18,
-          "horse": "オレンジフィールド",
-          "odds": 8.9
-        },
-        {
-          "position": 12,
-          "horseNumber": 16,
-          "horse": "ルミナスレイナ",
-          "odds": 298.1
-        },
-        {
-          "position": 13,
-          "horseNumber": 1,
-          "horse": "ローレルエース",
-          "odds": 255.9
-        },
-        {
-          "position": 14,
-          "horseNumber": 8,
-          "horse": "ピグマリオン",
-          "odds": 308.3
-        },
-        {
-          "position": 15,
-          "horseNumber": 17,
-          "horse": "ホウライブラック",
-          "odds": 332.1
-        },
-        {
-          "position": 16,
-          "horseNumber": 6,
-          "horse": "サヴマ",
-          "odds": 15.7
-        },
-        {
-          "position": 17,
-          "horseNumber": 12,
-          "horse": "アージェンタイド",
-          "odds": 456.5
-        },
-        {
-          "position": 18,
-          "horseNumber": 14,
-          "horse": "アティラン",
-          "odds": 120.3
-        }
-      ]
-    },
-    {
-      "raceId": 4030306,
-      "netKeibaRaceId": "202604030306",
-      "raceName": "新発田城特別",
-      "raceNumber": 6,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 3,
-          "horse": "ルーナディサングエ",
-          "odds": 2.1
-        },
-        {
-          "position": 2,
-          "horseNumber": 4,
-          "horse": "ヨドノタイヨウ",
-          "odds": 13.6
-        },
-        {
-          "position": 3,
-          "horseNumber": 10,
-          "horse": "リアライズオーラム",
-          "odds": 13.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "ルシャルムール",
-          "odds": 4.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "ヴェーヌドール",
-          "odds": 142.8
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "トレベルオール",
-          "odds": 17.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "アビヤント",
-          "odds": 5.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 7,
-          "horse": "アバレリュウ",
-          "odds": 40.3
-        },
-        {
-          "position": 9,
-          "horseNumber": 15,
-          "horse": "サトノラポール",
-          "odds": 17.6
-        },
-        {
-          "position": 10,
-          "horseNumber": 9,
-          "horse": "ゴットランド",
-          "odds": 159.4
-        },
-        {
-          "position": 11,
-          "horseNumber": 13,
-          "horse": "マルカベント",
-          "odds": 274.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 2,
-          "horse": "コスモシェルベット",
-          "odds": 54.2
-        },
-        {
-          "position": 13,
-          "horseNumber": 12,
-          "horse": "サウジバラード",
-          "odds": 44.9
-        },
-        {
-          "position": 14,
-          "horseNumber": 14,
-          "horse": "ジンガー",
-          "odds": 312.3
-        },
-        {
-          "position": 15,
-          "horseNumber": 1,
-          "horse": "ボールドタワー",
-          "odds": 37.2
-        }
-      ]
-    },
-    {
-      "raceId": 4030307,
-      "netKeibaRaceId": "202604030307",
-      "raceName": "赤倉特別",
-      "raceNumber": 7,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 2,
-          "horse": "ボウウィンドウ",
-          "odds": 2
-        },
-        {
-          "position": 2,
-          "horseNumber": 5,
-          "horse": "ロールザダイス",
-          "odds": 23.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 15,
-          "horse": "スピンザブラッド",
-          "odds": 50.4
-        },
-        {
-          "position": 4,
-          "horseNumber": 12,
-          "horse": "マイネルアズーロ",
-          "odds": 8.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 16,
-          "horse": "ピエナフェーヴル",
-          "odds": 6.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 17,
-          "horse": "マイネルアレス",
-          "odds": 11.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "ホウオウタイタン",
-          "odds": 7
-        },
-        {
-          "position": 8,
-          "horseNumber": 6,
-          "horse": "オリバナム",
-          "odds": 23.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "ペッレグリーニ",
-          "odds": 42.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "ツルマウカタチ",
-          "odds": 18
-        },
-        {
-          "position": 11,
-          "horseNumber": 7,
-          "horse": "ジャンビ",
-          "odds": 133.1
-        },
-        {
-          "position": 12,
-          "horseNumber": 1,
-          "horse": "ハギノコラソン",
-          "odds": 84.1
-        },
-        {
-          "position": 13,
-          "horseNumber": 14,
-          "horse": "カフェアローロ",
-          "odds": 241
-        },
-        {
-          "position": 14,
-          "horseNumber": 11,
-          "horse": "ティムール",
-          "odds": 80.5
-        },
-        {
-          "position": 15,
-          "horseNumber": 9,
-          "horse": "バガン",
-          "odds": 171.4
-        },
-        {
-          "position": 16,
-          "horseNumber": 13,
-          "horse": "エリーナストーム",
-          "odds": 19.5
-        },
-        {
-          "position": 17,
-          "horseNumber": 3,
-          "horse": "バンフィエルド",
-          "odds": 403.3
-        }
-      ]
-    },
-    {
-      "raceId": 4030308,
-      "netKeibaRaceId": "202604030308",
-      "raceName": "BSN賞",
-      "raceNumber": 8,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 7,
-          "horse": "メイショウズイウン",
-          "odds": 7.8
-        },
-        {
-          "position": 2,
-          "horseNumber": 3,
-          "horse": "タガノバビロン",
-          "odds": 2
-        },
-        {
-          "position": 3,
-          "horseNumber": 1,
-          "horse": "ピカピカサンダー",
-          "odds": 7.3
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "カズタンジャー",
-          "odds": 5.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 10,
-          "horse": "ハビレ",
-          "odds": 8.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 11,
-          "horse": "ベルイストワール",
-          "odds": 52.8
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "ショウナンライシン",
-          "odds": 33.3
-        },
-        {
-          "position": 8,
-          "horseNumber": 9,
-          "horse": "ハセドン",
-          "odds": 65.2
-        },
-        {
-          "position": 9,
-          "horseNumber": 4,
-          "horse": "フタイテンロック",
-          "odds": 53
-        },
-        {
-          "position": 10,
-          "horseNumber": 2,
-          "horse": "アムールドパリ",
-          "odds": 8
-        },
-        {
-          "position": 11,
-          "horseNumber": 8,
-          "horse": "ピースオブザライフ",
-          "odds": 179.3
-        }
-      ]
-    },
-    {
-      "raceId": 4030309,
-      "netKeibaRaceId": "202604030309",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 9,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 2,
-          "horse": "プレイザリード",
-          "odds": 3.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 8,
-          "horse": "ゴンファロニエーレ",
-          "odds": 3.9
-        },
-        {
-          "position": 3,
-          "horseNumber": 7,
-          "horse": "ミッドセンチュリー",
-          "odds": 10.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 11,
-          "horse": "ランブルスコ",
-          "odds": 3.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 12,
-          "horse": "テイキットイージー",
-          "odds": 49.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "ノーマジック",
-          "odds": 336.2
-        },
-        {
-          "position": 7,
-          "horseNumber": 3,
-          "horse": "ディーンズリスター",
-          "odds": 21.5
-        },
-        {
-          "position": 8,
-          "horseNumber": 1,
-          "horse": "ダンシングアウェイ",
-          "odds": 192.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 13,
-          "horse": "マイネルリーヒム",
-          "odds": 7.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "シャインフリーリー",
-          "odds": 265.9
-        },
-        {
-          "position": 11,
-          "horseNumber": 6,
-          "horse": "オプレントジュエル",
-          "odds": 14.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 10,
-          "horse": "フォーグッド",
-          "odds": 91.2
-        },
-        {
-          "position": 13,
-          "horseNumber": 9,
-          "horse": "コウセイケンタロス",
-          "odds": 349.5
-        }
-      ]
-    },
-    {
-      "raceId": 4030310,
-      "netKeibaRaceId": "202604030310",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 10,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 9,
-          "horse": "ライネリーベ",
-          "odds": 2.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 16,
-          "horse": "リラベガ",
-          "odds": 16.9
-        },
-        {
-          "position": 3,
-          "horseNumber": 6,
-          "horse": "タイセイフレッサ",
-          "odds": 3.3
-        },
-        {
-          "position": 4,
-          "horseNumber": 11,
-          "horse": "ダイユウルミナス",
-          "odds": 154.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 4,
-          "horse": "ソードスレイプニル",
-          "odds": 9.7
-        },
-        {
-          "position": 6,
-          "horseNumber": 14,
-          "horse": "ホットゥトロット",
-          "odds": 49.9
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "メイリー",
-          "odds": 30.4
-        },
-        {
-          "position": 8,
-          "horseNumber": 18,
-          "horse": "タイキオーベロン",
-          "odds": 34.3
-        },
-        {
-          "position": 9,
-          "horseNumber": 3,
-          "horse": "キャトルエピス",
-          "odds": 14.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 17,
-          "horse": "ガミーヌ",
-          "odds": 13.6
-        },
-        {
-          "position": 11,
-          "horseNumber": 7,
-          "horse": "ベレーバスク",
-          "odds": 10.1
-        },
-        {
-          "position": 12,
-          "horseNumber": 2,
-          "horse": "アルシャンティ",
-          "odds": 342.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 13,
-          "horse": "サーロー",
-          "odds": 13.9
-        },
-        {
-          "position": 14,
-          "horseNumber": 1,
-          "horse": "ビリオネアボーイ",
-          "odds": 127.9
-        },
-        {
-          "position": 15,
-          "horseNumber": 15,
-          "horse": "ディサイドオンミー",
-          "odds": 447.9
-        },
-        {
-          "position": 16,
-          "horseNumber": 8,
-          "horse": "フェーダーローター",
-          "odds": 143.4
-        },
-        {
-          "position": 17,
-          "horseNumber": 10,
-          "horse": "ワカミヤイリオス",
-          "odds": 243
-        },
-        {
-          "position": 18,
-          "horseNumber": 12,
-          "horse": "カシノリアーナ",
-          "odds": 321.4
-        }
-      ]
-    },
-    {
-      "raceId": 4030311,
-      "netKeibaRaceId": "202604030311",
-      "raceName": "3歳未勝利",
-      "raceNumber": 11,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 18,
-          "horse": "ピースフルマインド",
-          "odds": 84.6
-        },
-        {
-          "position": 2,
-          "horseNumber": 11,
-          "horse": "ヤマニンリンキング",
-          "odds": 14.3
-        },
-        {
-          "position": 3,
-          "horseNumber": 17,
-          "horse": "コスモアルペジオ",
-          "odds": 21.4
-        },
-        {
-          "position": 4,
-          "horseNumber": 5,
-          "horse": "グランフルス",
-          "odds": 74.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 3,
-          "horse": "エリュグレイス",
-          "odds": 8.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 15,
-          "horse": "レッドレガリア",
-          "odds": 1.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 9,
-          "horse": "ヘルヴィッツ",
-          "odds": 137.7
-        },
-        {
-          "position": 8,
-          "horseNumber": 7,
-          "horse": "ミリオングローリー",
-          "odds": 22.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 12,
-          "horse": "イベリスアマラ",
-          "odds": 98
-        },
-        {
-          "position": 10,
-          "horseNumber": 14,
-          "horse": "マイネルアルゴー",
-          "odds": 353.9
-        },
-        {
-          "position": 11,
-          "horseNumber": 2,
-          "horse": "ムーングレイル",
-          "odds": 5.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 4,
-          "horse": "ジーナグレイス",
-          "odds": 52.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 1,
-          "horse": "ウィズアツインクル",
-          "odds": 160.5
-        },
-        {
-          "position": 14,
-          "horseNumber": 8,
-          "horse": "スイートハイデン",
-          "odds": 142.4
-        },
-        {
-          "position": 15,
-          "horseNumber": 13,
-          "horse": "イノーマル",
-          "odds": 36.3
-        },
-        {
-          "position": 16,
-          "horseNumber": 6,
-          "horse": "レインボーワールド",
-          "odds": 309.1
-        },
-        {
-          "position": 17,
-          "horseNumber": 16,
-          "horse": "トーアシチフクジン",
-          "odds": 61.8
-        },
-        {
-          "position": 18,
-          "horseNumber": 10,
-          "horse": "ノブステップ",
-          "odds": 453.4
-        }
-      ]
-    },
-    {
-      "raceId": 4030312,
-      "netKeibaRaceId": "202604030312",
-      "raceName": "3歳未勝利",
-      "raceNumber": 12,
-      "date": "2026-08-29",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 7,
-          "horse": "ロンバスブレス",
-          "odds": 2.1
-        },
-        {
-          "position": 2,
-          "horseNumber": 3,
-          "horse": "エリースノー",
-          "odds": 4
-        },
-        {
-          "position": 3,
-          "horseNumber": 15,
-          "horse": "ライヴマティーニ",
-          "odds": 7
-        },
-        {
-          "position": 4,
-          "horseNumber": 13,
-          "horse": "テラシエスタ",
-          "odds": 125.6
-        },
-        {
-          "position": 5,
-          "horseNumber": 14,
-          "horse": "トリエンナーレ",
-          "odds": 6.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 10,
-          "horse": "ガヤーズベース",
-          "odds": 39.2
-        },
-        {
-          "position": 7,
-          "horseNumber": 6,
-          "horse": "ペイシャダンシング",
-          "odds": 72.1
-        },
-        {
-          "position": 8,
-          "horseNumber": 4,
-          "horse": "チュラヴェール",
-          "odds": 6.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 11,
-          "horse": "ケイツーキップ",
-          "odds": 52.8
-        },
-        {
-          "position": 10,
-          "horseNumber": 1,
-          "horse": "ペイシャラム",
-          "odds": 40.4
-        },
-        {
-          "position": 11,
-          "horseNumber": 5,
-          "horse": "シカゴキャッツ",
-          "odds": 273.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 2,
-          "horse": "リベラル",
-          "odds": 109.9
-        }
-      ]
-    },
-    {
-      "raceId": 1020301,
-      "netKeibaRaceId": "202601020301",
-      "raceName": "3歳未勝利",
-      "raceNumber": 1,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 13,
-          "horse": "ベルアズーロ",
-          "odds": 4.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 1,
-          "horse": "アズライトアスール",
-          "odds": 144.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 2,
-          "horse": "ロードステラート",
-          "odds": 5.2
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "ワンダーアスク",
-          "odds": 10.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "ゴールデンダガー",
-          "odds": 5.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 10,
-          "horse": "クールフィデル",
-          "odds": 16.6
-        },
-        {
-          "position": 7,
-          "horseNumber": 4,
-          "horse": "ショウナンタヅナ",
-          "odds": 22.4
-        },
-        {
-          "position": 8,
-          "horseNumber": 5,
-          "horse": "フロムザムーン",
-          "odds": 13.9
-        },
-        {
-          "position": 9,
-          "horseNumber": 8,
-          "horse": "アイムスティルミー",
-          "odds": 83.2
-        },
-        {
-          "position": 10,
-          "horseNumber": 3,
-          "horse": "アスコットダンス",
-          "odds": 104.3
-        },
-        {
-          "position": 11,
-          "horseNumber": 12,
-          "horse": "サンオブザサン",
-          "odds": 7.1
-        },
-        {
-          "position": 12,
-          "horseNumber": 11,
-          "horse": "メイショウタイザン",
-          "odds": 8.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 7,
-          "horse": "ダリアフレイバー",
-          "odds": 184
-        },
-        {
-          "position": 14,
-          "horseNumber": 14,
-          "horse": "アーデルブリックス",
-          "odds": 12.3
-        }
-      ]
-    },
-    {
-      "raceId": 1020302,
-      "netKeibaRaceId": "202601020302",
-      "raceName": "2歳未勝利",
-      "raceNumber": 2,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 5,
-          "horse": "タプティ",
-          "odds": 9.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 12,
-          "horse": "バタフライ",
-          "odds": 18.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 6,
-          "horse": "ルギッドドランジュ",
-          "odds": 6.3
-        },
-        {
-          "position": 4,
-          "horseNumber": 3,
-          "horse": "フォルトゥナロッサ",
-          "odds": 2
-        },
-        {
-          "position": 5,
-          "horseNumber": 10,
-          "horse": "アヴレディール",
-          "odds": 4.9
-        },
-        {
-          "position": 6,
-          "horseNumber": 1,
-          "horse": "セールデュクール",
-          "odds": 296.7
-        },
-        {
-          "position": 7,
-          "horseNumber": 4,
-          "horse": "セイレイカ",
-          "odds": 11.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 13,
-          "horse": "サトノパラディ",
-          "odds": 37.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 7,
-          "horse": "コイゾラ",
-          "odds": 57.2
-        },
-        {
-          "position": 10,
-          "horseNumber": 11,
-          "horse": "ルイスイメル",
-          "odds": 350
-        },
-        {
-          "position": 11,
-          "horseNumber": 9,
-          "horse": "ソーハッピー",
-          "odds": 11.5
-        },
-        {
-          "position": 12,
-          "horseNumber": 8,
-          "horse": "リラカリス",
-          "odds": 82.8
-        },
-        {
-          "position": 13,
-          "horseNumber": 2,
-          "horse": "ロゼハイスクール",
-          "odds": 193.9
-        }
-      ]
-    },
-    {
-      "raceId": 1020303,
-      "netKeibaRaceId": "202601020303",
-      "raceName": "2歳未勝利",
-      "raceNumber": 3,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 5,
-          "horse": "ロマノヴェリテ",
-          "odds": 15.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 9,
-          "horse": "イドム",
-          "odds": 18.3
-        },
-        {
-          "position": 3,
-          "horseNumber": 3,
-          "horse": "エコロナイン",
-          "odds": 11.2
-        },
-        {
-          "position": 4,
-          "horseNumber": 1,
-          "horse": "ダノンキューブ",
-          "odds": 1.1
-        },
-        {
-          "position": 5,
-          "horseNumber": 6,
-          "horse": "チェッリーニ",
-          "odds": 195.7
-        },
-        {
-          "position": 6,
-          "horseNumber": 8,
-          "horse": "トルネードサンダー",
-          "odds": 62.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 2,
-          "horse": "サンゴート",
-          "odds": 267.3
-        },
-        {
-          "position": 8,
-          "horseNumber": 7,
-          "horse": "マシュマロデイズ",
-          "odds": 30.4
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "マイネルサリーレ",
-          "odds": 177.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "アイアムツヨスギル",
-          "odds": 199.1
-        },
-        {
-          "position": 11,
-          "horseNumber": 11,
-          "horse": "シャイニーヒーロー",
-          "odds": 558.7
-        }
-      ]
-    },
-    {
-      "raceId": 1020304,
-      "netKeibaRaceId": "202601020304",
-      "raceName": "3歳未勝利",
-      "raceNumber": 4,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 5,
-          "horse": "アニマレイ",
-          "odds": 4.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 4,
-          "horse": "オスロクィーン",
-          "odds": 49.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 3,
-          "horse": "ハクサンレイホウ",
-          "odds": 82.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "ハイティー",
-          "odds": 2.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 12,
-          "horse": "スマートコーラル",
-          "odds": 4
-        },
-        {
-          "position": 6,
-          "horseNumber": 2,
-          "horse": "ゲレイロ",
-          "odds": 23.2
-        },
-        {
-          "position": 7,
-          "horseNumber": 7,
-          "horse": "フェイスリフト",
-          "odds": 3.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 11,
-          "horse": "ミスマラッカ",
-          "odds": 96.7
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "マッシブショット",
-          "odds": 27.8
-        },
-        {
-          "position": 10,
-          "horseNumber": 8,
-          "horse": "ジューンマロン",
-          "odds": 153.1
-        },
-        {
-          "position": 11,
-          "horseNumber": 1,
-          "horse": "ニシノギャルズ",
-          "odds": 19.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 9,
-          "horse": "ディースカウ",
-          "odds": 159.8
-        }
-      ]
-    },
-    {
-      "raceId": 1020305,
-      "netKeibaRaceId": "202601020305",
-      "raceName": "2歳新馬",
-      "raceNumber": 5,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 1,
-          "horse": "ユーフォナイト",
-          "odds": 4.9
-        },
-        {
-          "position": 2,
-          "horseNumber": 5,
-          "horse": "フィールザウィル",
-          "odds": 17.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 12,
-          "horse": "リュウノタキノボリ",
-          "odds": 68.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 11,
-          "horse": "モントリオール",
-          "odds": 4.7
-        },
-        {
-          "position": 5,
-          "horseNumber": 3,
-          "horse": "ロンバルディア",
-          "odds": 15.7
-        },
-        {
-          "position": 6,
-          "horseNumber": 9,
-          "horse": "ハリケンライズ",
-          "odds": 43.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 10,
-          "horse": "ゴーストミステリー",
-          "odds": 2.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 14,
-          "horse": "ルボワ",
-          "odds": 40.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 8,
-          "horse": "テンラッキーロード",
-          "odds": 8.9
-        },
-        {
-          "position": 10,
-          "horseNumber": 2,
-          "horse": "ハイネスプラウド",
-          "odds": 31.8
-        },
-        {
-          "position": 11,
-          "horseNumber": 6,
-          "horse": "コスモセイント",
-          "odds": 51.9
-        },
-        {
-          "position": 12,
-          "horseNumber": 13,
-          "horse": "ルクシエル",
-          "odds": 28
-        },
-        {
-          "position": 13,
-          "horseNumber": 7,
-          "horse": "フクノブロッサム",
-          "odds": 164.6
-        },
-        {
-          "position": 14,
-          "horseNumber": 4,
-          "horse": "ウィナーズクロノ",
-          "odds": 149.2
-        }
-      ]
-    },
-    {
-      "raceId": 1020306,
-      "netKeibaRaceId": "202601020306",
-      "raceName": "3歳未勝利",
-      "raceNumber": 6,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 11,
-          "horse": "ペカリーナ",
-          "odds": 3
-        },
-        {
-          "position": 2,
-          "horseNumber": 7,
-          "horse": "ランウェイミューズ",
-          "odds": 7.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 1,
-          "horse": "ヒルノボローニャ",
-          "odds": 17.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 4,
-          "horse": "ヒメヒオウギ",
-          "odds": 19.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 2,
-          "horse": "フレンチブラッサム",
-          "odds": 38.8
-        },
-        {
-          "position": 6,
-          "horseNumber": 8,
-          "horse": "サートゥルチェア",
-          "odds": 10.8
-        },
-        {
-          "position": 7,
-          "horseNumber": 6,
-          "horse": "エイシンキーンラン",
-          "odds": 9
-        },
-        {
-          "position": 8,
-          "horseNumber": 13,
-          "horse": "シンデレラカラー",
-          "odds": 267.7
-        },
-        {
-          "position": 9,
-          "horseNumber": 12,
-          "horse": "サウンドファミリエ",
-          "odds": 5.2
-        },
-        {
-          "position": 10,
-          "horseNumber": 14,
-          "horse": "ビロングトゥミー",
-          "odds": 9.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 9,
-          "horse": "ハイバーニアン",
-          "odds": 108.4
-        },
-        {
-          "position": 12,
-          "horseNumber": 3,
-          "horse": "イトシサ",
-          "odds": 8.3
-        },
-        {
-          "position": 13,
-          "horseNumber": 10,
-          "horse": "ジャーナーリア",
-          "odds": 46.1
-        },
-        {
-          "position": 14,
-          "horseNumber": 5,
-          "horse": "グリニッジローズ",
-          "odds": 186.2
-        }
-      ]
-    },
-    {
-      "raceId": 1020307,
-      "netKeibaRaceId": "202601020307",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 7,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 15,
-          "horse": "ツルノマイハシ",
-          "odds": 5.8
-        },
-        {
-          "position": 2,
-          "horseNumber": 16,
-          "horse": "スプリングデイ",
-          "odds": 43.8
-        },
-        {
-          "position": 3,
-          "horseNumber": 11,
-          "horse": "ペガサスノース",
-          "odds": 89.7
-        },
-        {
-          "position": 4,
-          "horseNumber": 9,
-          "horse": "ラプランセス",
-          "odds": 6
-        },
-        {
-          "position": 5,
-          "horseNumber": 4,
-          "horse": "ニルマーネル",
-          "odds": 6.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 14,
-          "horse": "マグネシアブリック",
-          "odds": 8.7
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "ジーティーエスピ",
-          "odds": 10.5
-        },
-        {
-          "position": 8,
-          "horseNumber": 5,
-          "horse": "グロリアスマーチ",
-          "odds": 7.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 12,
-          "horse": "ペイシャアーサー",
-          "odds": 82.9
-        },
-        {
-          "position": 10,
-          "horseNumber": 7,
-          "horse": "ミレニアルピンク",
-          "odds": 14.5
-        },
-        {
-          "position": 11,
-          "horseNumber": 10,
-          "horse": "ハルヒメ",
-          "odds": 8.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 2,
-          "horse": "プリュノワール",
-          "odds": 21.9
-        },
-        {
-          "position": 13,
-          "horseNumber": 13,
-          "horse": "ナンナンプー",
-          "odds": 48.7
-        },
-        {
-          "position": 14,
-          "horseNumber": 1,
-          "horse": "ハッピーラッキー",
-          "odds": 10.3
-        },
-        {
-          "position": 15,
-          "horseNumber": 6,
-          "horse": "ロードヴェルテクス",
-          "odds": 180.1
-        },
-        {
-          "position": 16,
-          "horseNumber": 3,
-          "horse": "レッドカメリア",
-          "odds": 84.3
-        }
-      ]
-    },
-    {
-      "raceId": 1020308,
-      "netKeibaRaceId": "202601020308",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 8,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 9,
-          "horse": "スターオブロンドン",
-          "odds": 7.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 5,
-          "horse": "アチーヴァー",
-          "odds": 2.8
-        },
-        {
-          "position": 3,
-          "horseNumber": 6,
-          "horse": "レッドフロイデ",
-          "odds": 5.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 3,
-          "horse": "ロードアルディート",
-          "odds": 5.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 8,
-          "horse": "ピエナオルカ",
-          "odds": 4.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 10,
-          "horse": "ルージュエピック",
-          "odds": 179.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 11,
-          "horse": "ノリノドラゴン",
-          "odds": 61.3
-        },
-        {
-          "position": 8,
-          "horseNumber": 4,
-          "horse": "エタンセル",
-          "odds": 8.7
-        },
-        {
-          "position": 9,
-          "horseNumber": 2,
-          "horse": "ガビーズメロディ",
-          "odds": 160.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 1,
-          "horse": "エコロゼルダ",
-          "odds": 74.2
-        }
-      ]
-    },
-    {
-      "raceId": 1020309,
-      "netKeibaRaceId": "202601020309",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 9,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 3,
-          "horse": "アイドクレース",
-          "odds": 2.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 2,
-          "horse": "マイバラード",
-          "odds": 45.3
-        },
-        {
-          "position": 3,
-          "horseNumber": 5,
-          "horse": "カージオイド",
-          "odds": 12
-        },
-        {
-          "position": 4,
-          "horseNumber": 9,
-          "horse": "カイシンパジェント",
-          "odds": 69.6
-        },
-        {
-          "position": 5,
-          "horseNumber": 7,
-          "horse": "グランセゾン",
-          "odds": 4.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 8,
-          "horse": "キタノサリスカ",
-          "odds": 8
-        },
-        {
-          "position": 7,
-          "horseNumber": 10,
-          "horse": "エオアリイ",
-          "odds": 30.3
-        },
-        {
-          "position": 8,
-          "horseNumber": 6,
-          "horse": "ブランドブラン",
-          "odds": 5.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 4,
-          "horse": "ウインイルネージュ",
-          "odds": 194.9
-        },
-        {
-          "position": 10,
-          "horseNumber": 12,
-          "horse": "コスモキャバリエ",
-          "odds": 18.1
-        },
-        {
-          "position": 11,
-          "horseNumber": 11,
-          "horse": "エイトスターズ",
-          "odds": 157
-        },
-        {
-          "position": 12,
-          "horseNumber": 1,
-          "horse": "ミエノストロング",
-          "odds": 12.5
-        }
-      ]
-    },
-    {
-      "raceId": 1020310,
-      "netKeibaRaceId": "202601020310",
-      "raceName": "すずらん賞",
-      "raceNumber": 10,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 3,
-          "horse": "ワールドエンジェル",
-          "odds": 4.6
-        },
-        {
-          "position": 2,
-          "horseNumber": 12,
-          "horse": "ウインガラハッド",
-          "odds": 2.6
-        },
-        {
-          "position": 3,
-          "horseNumber": 5,
-          "horse": "ピンクゴールド",
-          "odds": 99.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 4,
-          "horse": "スハッチェ",
-          "odds": 151.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "ラビリンスティアラ",
-          "odds": 15.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 7,
-          "horse": "ピクニックマーチ",
-          "odds": 14.6
-        },
-        {
-          "position": 7,
-          "horseNumber": 10,
-          "horse": "ヌーンベルク",
-          "odds": 8.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 1,
-          "horse": "ルアシュエル",
-          "odds": 19.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 9,
-          "horse": "ムーンベリル",
-          "odds": 8.4
-        },
-        {
-          "position": 10,
-          "horseNumber": 8,
-          "horse": "タイフーンナイン",
-          "odds": 5.3
-        },
-        {
-          "position": 11,
-          "horseNumber": 6,
-          "horse": "トラデスカンティア",
-          "odds": 33.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 2,
-          "horse": "ルベルグラン",
-          "odds": 82.1
-        }
-      ]
-    },
-    {
-      "raceId": 1020311,
-      "netKeibaRaceId": "202601020311",
-      "raceName": "札幌日刊スポーツ杯",
-      "raceNumber": 11,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 8,
-          "horse": "レジェンドシップ",
-          "odds": 11.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 12,
-          "horse": "バルティカ",
-          "odds": 5.4
-        },
-        {
-          "position": 3,
-          "horseNumber": 5,
-          "horse": "ハニードレス",
-          "odds": 15.2
-        },
-        {
-          "position": 4,
-          "horseNumber": 3,
-          "horse": "マイネルフォルツァ",
-          "odds": 29.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 14,
-          "horse": "バースライト",
-          "odds": 9.9
-        },
-        {
-          "position": 6,
-          "horseNumber": 7,
-          "horse": "メイショウアイル",
-          "odds": 7.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 4,
-          "horse": "ウィルサヴァイブ",
-          "odds": 12.8
-        },
-        {
-          "position": 8,
-          "horseNumber": 10,
-          "horse": "ドッビアーコ",
-          "odds": 59.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 9,
-          "horse": "ナグルファル",
-          "odds": 35.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 13,
-          "horse": "コリカンチャ",
-          "odds": 32.5
-        },
-        {
-          "position": 11,
-          "horseNumber": 2,
-          "horse": "マイネルバーテクス",
-          "odds": 71.4
-        },
-        {
-          "position": 12,
-          "horseNumber": 6,
-          "horse": "アリスメティーク",
-          "odds": 2.5
-        },
-        {
-          "position": 13,
-          "horseNumber": 1,
-          "horse": "エボルヴィング",
-          "odds": 18.1
-        },
-        {
-          "position": 14,
-          "horseNumber": 11,
-          "horse": "フォルテフィオーレ",
-          "odds": 35.8
-        }
-      ]
-    },
-    {
-      "raceId": 1020312,
-      "netKeibaRaceId": "202601020312",
-      "raceName": "千歳特別",
-      "raceNumber": 12,
-      "date": "2026-08-29",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 10,
-          "horse": "オンザムービー",
-          "odds": 1.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 11,
-          "horse": "タガノエルー",
-          "odds": 4.9
-        },
-        {
-          "position": 3,
-          "horseNumber": 7,
-          "horse": "リメンバーヒム",
-          "odds": 94.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 4,
-          "horse": "アラナコア",
-          "odds": 22.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "マーゴットサンズ",
-          "odds": 11
-        },
-        {
-          "position": 6,
-          "horseNumber": 6,
-          "horse": "レディゴディヴァ",
-          "odds": 320.6
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "ホレーショ",
-          "odds": 26.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 3,
-          "horse": "ディアウス",
-          "odds": 17
-        },
-        {
-          "position": 9,
-          "horseNumber": 1,
-          "horse": "エンプレスフレーム",
-          "odds": 141
-        },
-        {
-          "position": 10,
-          "horseNumber": 8,
-          "horse": "ヤコブセン",
-          "odds": 229.4
-        },
-        {
-          "position": 11,
-          "horseNumber": 12,
-          "horse": "シャンハイナイト",
-          "odds": 105
-        },
-        {
-          "position": 12,
-          "horseNumber": 2,
-          "horse": "ルージュマローネ",
-          "odds": 137.4
-        }
-      ]
-    },
-    {
-      "raceId": 7030401,
-      "netKeibaRaceId": "202607030401",
-      "raceName": "2歳未勝利",
-      "raceNumber": 1,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 8,
-          "horse": "ヴィヴェローネ",
-          "odds": 1.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 5,
-          "horse": "コスモルミナ",
-          "odds": 7.5
-        },
-        {
-          "position": 3,
-          "horseNumber": 4,
-          "horse": "コジアン",
-          "odds": 10.9
-        },
-        {
-          "position": 4,
-          "horseNumber": 7,
-          "horse": "ロンリーマン",
-          "odds": 28.1
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "スターオブザイヤー",
-          "odds": 5.5
-        },
-        {
-          "position": 6,
-          "horseNumber": 2,
-          "horse": "ナポリ",
-          "odds": 96
-        },
-        {
-          "position": 7,
-          "horseNumber": 3,
-          "horse": "スピーディスピン",
-          "odds": 6.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 6,
-          "horse": "ダイメイアゲイン",
-          "odds": 246.4
-        },
-        {
-          "position": 9,
-          "horseNumber": 1,
-          "horse": "ビップルーチェ",
-          "odds": 53.4
-        },
-        {
-          "position": 10,
-          "horseNumber": 10,
-          "horse": "ヤマトデュノール",
-          "odds": 492.6
-        }
-      ]
-    },
-    {
-      "raceId": 7030402,
-      "netKeibaRaceId": "202607030402",
-      "raceName": "2歳新馬",
-      "raceNumber": 2,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 8,
-          "horse": "メイショウセイクウ",
-          "odds": 15.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 7,
-          "horse": "ラガッタレアーレ",
-          "odds": 12.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 6,
-          "horse": "ナイトインチュニス",
-          "odds": 6.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 5,
-          "horse": "シャトンダンス",
-          "odds": 23.7
-        },
-        {
-          "position": 5,
-          "horseNumber": 2,
-          "horse": "シーラーステート",
-          "odds": 2.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 1,
-          "horse": "サトノボルテクス",
-          "odds": 24
-        },
-        {
-          "position": 7,
-          "horseNumber": 9,
-          "horse": "メイショウスパーク",
-          "odds": 67.6
-        },
-        {
-          "position": 8,
-          "horseNumber": 4,
-          "horse": "コスモクラウン",
-          "odds": 2.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 3,
-          "horse": "ベラジオセブン",
-          "odds": 57.4
-        },
-        {
-          "position": 10,
-          "horseNumber": 10,
-          "horse": "カフジポポー",
-          "odds": 24.2
-        }
-      ]
-    },
-    {
-      "raceId": 7030403,
-      "netKeibaRaceId": "202607030403",
-      "raceName": "2歳新馬",
-      "raceNumber": 3,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 7,
-          "horse": "ゴーイントゥノヴァ",
-          "odds": 5.8
-        },
-        {
-          "position": 2,
-          "horseNumber": 10,
-          "horse": "ルクスアルカード",
-          "odds": 12.2
-        },
-        {
-          "position": 3,
-          "horseNumber": 4,
-          "horse": "ポカポカヨウキ",
-          "odds": 4.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 9,
-          "horse": "ロードフローリス",
-          "odds": 7.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 1,
-          "horse": "サイモンジェセル",
-          "odds": 58.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 6,
-          "horse": "アモロロプーロ",
-          "odds": 53.7
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "エーテルワーム",
-          "odds": 7.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 11,
-          "horse": "ワンダーラヴグッド",
-          "odds": 138.3
-        },
-        {
-          "position": 9,
-          "horseNumber": 2,
-          "horse": "ブレイズフォート",
-          "odds": 3.9
-        },
-        {
-          "position": 10,
-          "horseNumber": 3,
-          "horse": "ジェントル",
-          "odds": 17.6
-        },
-        {
-          "position": 11,
-          "horseNumber": 5,
-          "horse": "コルキス",
-          "odds": 7.1
-        }
-      ]
-    },
-    {
-      "raceId": 7030404,
-      "netKeibaRaceId": "202607030404",
-      "raceName": "3歳未勝利",
-      "raceNumber": 4,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 7,
-          "horse": "セッシュウ",
-          "odds": 1.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 2,
-          "horse": "プペアンビスキュイ",
-          "odds": 12.9
-        },
-        {
-          "position": 3,
-          "horseNumber": 10,
-          "horse": "ラッキーヴォーグ",
-          "odds": 13.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 8,
-          "horse": "メイショウヒタカミ",
-          "odds": 20.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 13,
-          "horse": "サカトクフェイス",
-          "odds": 100.1
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "ハツアカネ",
-          "odds": 75.8
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "キングズテイル",
-          "odds": 4.7
-        },
-        {
-          "position": 8,
-          "horseNumber": 11,
-          "horse": "メイショウドキョウ",
-          "odds": 278.7
-        },
-        {
-          "position": 9,
-          "horseNumber": 15,
-          "horse": "サンロンブル",
-          "odds": 81.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 14,
-          "horse": "ウェンロック",
-          "odds": 15.7
-        },
-        {
-          "position": 11,
-          "horseNumber": 9,
-          "horse": "デュードロップ",
-          "odds": 71.4
-        },
-        {
-          "position": 12,
-          "horseNumber": 16,
-          "horse": "メイショウケンゴウ",
-          "odds": 149.6
-        },
-        {
-          "position": 13,
-          "horseNumber": 4,
-          "horse": "カツラコマチ",
-          "odds": 218.3
-        },
-        {
-          "position": 14,
-          "horseNumber": 6,
-          "horse": "グランブリーゼ",
-          "odds": 404.3
-        },
-        {
-          "position": 15,
-          "horseNumber": 3,
-          "horse": "オーロラボレアリス",
-          "odds": 21.6
-        },
-        {
-          "position": 16,
-          "horseNumber": 12,
-          "horse": "サウンドヴィヴァン",
-          "odds": 133.8
-        }
-      ]
-    },
-    {
-      "raceId": 7030405,
-      "netKeibaRaceId": "202607030405",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 5,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 10,
-          "horse": "アトモス",
-          "odds": 3.4
-        },
-        {
-          "position": 2,
-          "horseNumber": 12,
-          "horse": "ルシタニア",
-          "odds": 135.2
-        },
-        {
-          "position": 3,
-          "horseNumber": 11,
-          "horse": "ステイクオール",
-          "odds": 12.3
-        },
-        {
-          "position": 4,
-          "horseNumber": 3,
-          "horse": "ブームバップビート",
-          "odds": 2.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 8,
-          "horse": "ビービーバザーク",
-          "odds": 14.5
-        },
-        {
-          "position": 6,
-          "horseNumber": 4,
-          "horse": "クラックショット",
-          "odds": 12.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 6,
-          "horse": "オーレアミスト",
-          "odds": 43.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 9,
-          "horse": "メイショウマドロス",
-          "odds": 5.4
-        },
-        {
-          "position": 9,
-          "horseNumber": 5,
-          "horse": "タリスマン",
-          "odds": 18.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 1,
-          "horse": "マジックブルー",
-          "odds": 112.6
-        },
-        {
-          "position": 11,
-          "horseNumber": 2,
-          "horse": "スコーピオンイメル",
-          "odds": 55.5
-        },
-        {
-          "position": 12,
-          "horseNumber": 7,
-          "horse": "トワイライトサイト",
-          "odds": 109.6
-        },
-        {
-          "position": 13,
-          "horseNumber": 13,
-          "horse": "シンギタイ",
-          "odds": 235.1
-        }
-      ]
-    },
-    {
-      "raceId": 7030406,
-      "netKeibaRaceId": "202607030406",
-      "raceName": "白川郷S",
-      "raceNumber": 6,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 6,
-          "horse": "ビービークローサー",
-          "odds": 1.3
-        },
-        {
-          "position": 2,
-          "horseNumber": 3,
-          "horse": "ダンツシタン",
-          "odds": 12.9
-        },
-        {
-          "position": 3,
-          "horseNumber": 14,
-          "horse": "レヴァンテシチー",
-          "odds": 20.7
-        },
-        {
-          "position": 4,
-          "horseNumber": 16,
-          "horse": "ゴッドエスパーダ",
-          "odds": 8.7
-        },
-        {
-          "position": 5,
-          "horseNumber": 5,
-          "horse": "シャルクハフト",
-          "odds": 201.9
-        },
-        {
-          "position": 6,
-          "horseNumber": 2,
-          "horse": "ペンナヴェローチェ",
-          "odds": 20.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "インザモーメント",
-          "odds": 42.7
-        },
-        {
-          "position": 8,
-          "horseNumber": 15,
-          "horse": "キーチパルフェ",
-          "odds": 23.1
-        },
-        {
-          "position": 9,
-          "horseNumber": 9,
-          "horse": "リューデスハイム",
-          "odds": 16.7
-        },
-        {
-          "position": 10,
-          "horseNumber": 10,
-          "horse": "インジケーター",
-          "odds": 139.1
-        },
-        {
-          "position": 11,
-          "horseNumber": 7,
-          "horse": "タイセイカイザー",
-          "odds": 38.5
-        },
-        {
-          "position": 12,
-          "horseNumber": 13,
-          "horse": "メイショウシナノ",
-          "odds": 49.3
-        },
-        {
-          "position": 13,
-          "horseNumber": 12,
-          "horse": "クァンタムウェーブ",
-          "odds": 23
-        },
-        {
-          "position": 14,
-          "horseNumber": 1,
-          "horse": "サンセットブライト",
-          "odds": 346.9
-        },
-        {
-          "position": 15,
-          "horseNumber": 11,
-          "horse": "フームスムート",
-          "odds": 409
-        },
-        {
-          "position": 16,
-          "horseNumber": 4,
-          "horse": "ビップスコーピオン",
-          "odds": 115.9
-        }
-      ]
-    },
-    {
-      "raceId": 7030407,
-      "netKeibaRaceId": "202607030407",
-      "raceName": "中京2歳S",
-      "raceNumber": 7,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 9,
-          "horse": "ジーティーマイカ",
-          "odds": 1.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 4,
-          "horse": "シスキンブルーム",
-          "odds": 9.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 7,
-          "horse": "ビスケットサンド",
-          "odds": 4
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "ジャスパートレノ",
-          "odds": 34.4
-        },
-        {
-          "position": 5,
-          "horseNumber": 3,
-          "horse": "サンタンジェロ",
-          "odds": 5.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 2,
-          "horse": "バクソウシャチョウ",
-          "odds": 17.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "マルモリムソウ",
-          "odds": 19
-        },
-        {
-          "position": 8,
-          "horseNumber": 1,
-          "horse": "ピコキング",
-          "odds": 137.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 8,
-          "horse": "ピコジャック",
-          "odds": 151.7
-        }
-      ]
-    },
-    {
-      "raceId": 7030408,
-      "netKeibaRaceId": "202607030408",
-      "raceName": "熊野特別",
-      "raceNumber": 8,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 7,
-          "horse": "カフジエメンタール",
-          "odds": 6.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 3,
-          "horse": "ノチェセラーダ",
-          "odds": 9.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 8,
-          "horse": "ヤマニンループ",
-          "odds": 152.4
-        },
-        {
-          "position": 4,
-          "horseNumber": 9,
-          "horse": "ジェットブレード",
-          "odds": 200.4
-        },
-        {
-          "position": 5,
-          "horseNumber": 12,
-          "horse": "スイートオレンジ",
-          "odds": 28.8
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "ソルパッサーレ",
-          "odds": 7
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "ブレットパス",
-          "odds": 3.5
-        },
-        {
-          "position": 8,
-          "horseNumber": 14,
-          "horse": "ジュンライデン",
-          "odds": 55
-        },
-        {
-          "position": 9,
-          "horseNumber": 6,
-          "horse": "ニュークレド",
-          "odds": 22.2
-        },
-        {
-          "position": 10,
-          "horseNumber": 2,
-          "horse": "サガルマータ",
-          "odds": 3.7
-        },
-        {
-          "position": 11,
-          "horseNumber": 13,
-          "horse": "オルトパラティウム",
-          "odds": 37.9
-        },
-        {
-          "position": 12,
-          "horseNumber": 15,
-          "horse": "メイショウナルカミ",
-          "odds": 10.2
-        },
-        {
-          "position": 13,
-          "horseNumber": 11,
-          "horse": "ビップチェイス",
-          "odds": 110.6
-        },
-        {
-          "position": 14,
-          "horseNumber": 10,
-          "horse": "シャドウマスター",
-          "odds": 19
-        },
-        {
-          "position": 15,
-          "horseNumber": 4,
-          "horse": "ショウナンハウル",
-          "odds": 309.2
-        }
-      ]
-    },
-    {
-      "raceId": 7030409,
-      "netKeibaRaceId": "202607030409",
-      "raceName": "3歳未勝利",
-      "raceNumber": 9,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 10,
-          "horse": "アキノビューティー",
-          "odds": 2.8
-        },
-        {
-          "position": 2,
-          "horseNumber": 3,
-          "horse": "キミガスキダ",
-          "odds": 7.3
-        },
-        {
-          "position": 3,
-          "horseNumber": 9,
-          "horse": "スマイルガーデン",
-          "odds": 32.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "タガノアルテミス",
-          "odds": 4.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 12,
-          "horse": "ローズラフィネ",
-          "odds": 4.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 14,
-          "horse": "レウコテア",
-          "odds": 23.3
-        },
-        {
-          "position": 7,
-          "horseNumber": 15,
-          "horse": "ラミアスペランツァ",
-          "odds": 16
-        },
-        {
-          "position": 8,
-          "horseNumber": 13,
-          "horse": "バトルセレーネ",
-          "odds": 28.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 7,
-          "horse": "ダノンプレリュード",
-          "odds": 36.6
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "オーブフレッシュ",
-          "odds": 15.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 11,
-          "horse": "スマートエトワール",
-          "odds": 21.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 1,
-          "horse": "ベリベリハッピー",
-          "odds": 193.2
-        },
-        {
-          "position": 13,
-          "horseNumber": 8,
-          "horse": "アンヌグロース",
-          "odds": 106.5
-        },
-        {
-          "position": 14,
-          "horseNumber": 5,
-          "horse": "タマモパルファン",
-          "odds": 106.5
-        },
-        {
-          "position": 15,
-          "horseNumber": 2,
-          "horse": "スプレンドーレ",
-          "odds": 90.1
-        }
-      ]
-    },
-    {
-      "raceId": 7030410,
-      "netKeibaRaceId": "202607030410",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 10,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 6,
-          "horse": "レッドヴァリアート",
-          "odds": 6
-        },
-        {
-          "position": 2,
-          "horseNumber": 2,
-          "horse": "エテルノレガーメ",
-          "odds": 5.2
-        },
-        {
-          "position": 3,
-          "horseNumber": 1,
-          "horse": "リアルセンター",
-          "odds": 47.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 8,
-          "horse": "ゼンノインヴォーク",
-          "odds": 4.1
-        },
-        {
-          "position": 5,
-          "horseNumber": 10,
-          "horse": "ロードスタニング",
-          "odds": 2.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 3,
-          "horse": "サイモンノーブル",
-          "odds": 109
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "バークシャーシチー",
-          "odds": 7.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 9,
-          "horse": "ロードメルヴェイユ",
-          "odds": 14.2
-        },
-        {
-          "position": 9,
-          "horseNumber": 7,
-          "horse": "シュエットアムール",
-          "odds": 285.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "バーバラップ",
-          "odds": 42
-        }
-      ]
-    },
-    {
-      "raceId": 7030411,
-      "netKeibaRaceId": "202607030411",
-      "raceName": "3歳未勝利",
-      "raceNumber": 11,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 17,
-          "horse": "カルロット",
-          "odds": 6.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 13,
-          "horse": "パトローナス",
-          "odds": 7.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 7,
-          "horse": "ハピネスサンライズ",
-          "odds": 11.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 5,
-          "horse": "バルフルール",
-          "odds": 11.7
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "リントゥラウル",
-          "odds": 10.3
-        },
-        {
-          "position": 6,
-          "horseNumber": 2,
-          "horse": "トウカイジーク",
-          "odds": 20.6
-        },
-        {
-          "position": 7,
-          "horseNumber": 15,
-          "horse": "ミッキーラヴィータ",
-          "odds": 3.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 9,
-          "horse": "デルニエジョイ",
-          "odds": 25.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 14,
-          "horse": "モカプウイング",
-          "odds": 38.7
-        },
-        {
-          "position": 10,
-          "horseNumber": 6,
-          "horse": "ルーセントムーン",
-          "odds": 111.7
-        },
-        {
-          "position": 11,
-          "horseNumber": 12,
-          "horse": "ナデシコザクラ",
-          "odds": 110.9
-        },
-        {
-          "position": 12,
-          "horseNumber": 3,
-          "horse": "シャンデリュイーズ",
-          "odds": 107.5
-        },
-        {
-          "position": 13,
-          "horseNumber": 16,
-          "horse": "ボールドペイト",
-          "odds": 133.2
-        },
-        {
-          "position": 14,
-          "horseNumber": 18,
-          "horse": "エコロディアン",
-          "odds": 5.7
-        },
-        {
-          "position": 15,
-          "horseNumber": 8,
-          "horse": "スイートポメロ",
-          "odds": 64.3
-        },
-        {
-          "position": 16,
-          "horseNumber": 1,
-          "horse": "プリモマーレ",
-          "odds": 22.1
-        },
-        {
-          "position": 17,
-          "horseNumber": 4,
-          "horse": "メイショウトライオ",
-          "odds": 248.2
-        },
-        {
-          "position": 18,
-          "horseNumber": 10,
-          "horse": "プリュスエクラ",
-          "odds": 25.6
-        }
-      ]
-    },
-    {
-      "raceId": 7030412,
-      "netKeibaRaceId": "202607030412",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 12,
-      "date": "2026-08-30",
-      "venue": "中京",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 6,
-          "horse": "ダノンステート",
-          "odds": 19.8
-        },
-        {
-          "position": 2,
-          "horseNumber": 11,
-          "horse": "ヒルノプーリア",
-          "odds": 1.8
-        },
-        {
-          "position": 3,
-          "horseNumber": 1,
-          "horse": "ヴォンドゥ",
-          "odds": 14.6
-        },
-        {
-          "position": 4,
-          "horseNumber": 3,
-          "horse": "アーガイルショア",
-          "odds": 12.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 4,
-          "horse": "サヨノパララックス",
-          "odds": 152.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 7,
-          "horse": "ミスヘンリー",
-          "odds": 90
-        },
-        {
-          "position": 7,
-          "horseNumber": 9,
-          "horse": "メラヴィリオーザ",
-          "odds": 226.8
-        },
-        {
-          "position": 8,
-          "horseNumber": 13,
-          "horse": "タイセイブロウ",
-          "odds": 21
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "グラスゴー",
-          "odds": 30.9
-        },
-        {
-          "position": 10,
-          "horseNumber": 2,
-          "horse": "オンザノアール",
-          "odds": 13.5
-        },
-        {
-          "position": 11,
-          "horseNumber": 12,
-          "horse": "ラヴネヴァーダイズ",
-          "odds": 3.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 8,
-          "horse": "レジェンダリーデイ",
-          "odds": 81.3
-        },
-        {
-          "position": 13,
-          "horseNumber": 5,
-          "horse": "モノノケ",
-          "odds": 107.3
-        },
-        {
-          "position": 14,
-          "horseNumber": 14,
-          "horse": "パワポケビー",
-          "odds": 319.3
-        }
-      ]
-    },
-    {
-      "raceId": 4030401,
-      "netKeibaRaceId": "202604030401",
-      "raceName": "3歳以上障害未勝利",
-      "raceNumber": 1,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 9,
-          "horse": "オーサムストローク",
-          "odds": 5.6
-        },
-        {
-          "position": 2,
-          "horseNumber": 13,
-          "horse": "ゴールデンステップ",
-          "odds": 2.9
-        },
-        {
-          "position": 3,
-          "horseNumber": 6,
-          "horse": "エポカスピーガ",
-          "odds": 43.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 5,
-          "horse": "マルディランダ",
-          "odds": 2.5
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "トラマンダーレ",
-          "odds": 14.9
-        },
-        {
-          "position": 6,
-          "horseNumber": 8,
-          "horse": "ブラックシールド",
-          "odds": 6.9
-        },
-        {
-          "position": 7,
-          "horseNumber": 4,
-          "horse": "メイショウブレゲ",
-          "odds": 18.3
-        },
-        {
-          "position": 8,
-          "horseNumber": 1,
-          "horse": "フレイムジョーカー",
-          "odds": 39.4
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "ヨシノヤッタルデー",
-          "odds": 159.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 7,
-          "horse": "バトンロード",
-          "odds": 255.3
-        },
-        {
-          "position": 11,
-          "horseNumber": 12,
-          "horse": "スノーリン",
-          "odds": 283.7
-        },
-        {
-          "position": 12,
-          "horseNumber": 3,
-          "horse": "ニシノクードクール",
-          "odds": 53.1
-        }
-      ]
-    },
-    {
-      "raceId": 4030402,
-      "netKeibaRaceId": "202604030402",
-      "raceName": "2歳新馬",
-      "raceNumber": 2,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 3,
-          "horse": "ウラノグラフィア",
-          "odds": 2.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 9,
-          "horse": "レッドマウロア",
-          "odds": 3.2
-        },
-        {
-          "position": 3,
-          "horseNumber": 10,
-          "horse": "スタレネルヴェント",
-          "odds": 70.6
-        },
-        {
-          "position": 4,
-          "horseNumber": 13,
-          "horse": "タイセイリッター",
-          "odds": 10.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 8,
-          "horse": "ウィザードシチー",
-          "odds": 80
-        },
-        {
-          "position": 6,
-          "horseNumber": 2,
-          "horse": "ゴルトシェーン",
-          "odds": 12.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 11,
-          "horse": "ギガントシュラーク",
-          "odds": 166.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 6,
-          "horse": "ニシノマキロイ",
-          "odds": 59
-        },
-        {
-          "position": 9,
-          "horseNumber": 1,
-          "horse": "ゴールドバーニング",
-          "odds": 75.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "マイトレーヤー",
-          "odds": 18.3
-        },
-        {
-          "position": 11,
-          "horseNumber": 7,
-          "horse": "ピーエムリンダ",
-          "odds": 25.5
-        },
-        {
-          "position": 12,
-          "horseNumber": 12,
-          "horse": "エコロゲラン",
-          "odds": 22.8
-        }
-      ]
-    },
-    {
-      "raceId": 4030403,
-      "netKeibaRaceId": "202604030403",
-      "raceName": "2歳未勝利",
-      "raceNumber": 3,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 2,
-          "horse": "ニシノリリックス",
-          "odds": 61.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 5,
-          "horse": "エクスマキナ",
-          "odds": 2.4
-        },
-        {
-          "position": 3,
-          "horseNumber": 6,
-          "horse": "ウイニングレイ",
-          "odds": 4.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 7,
-          "horse": "ハンデンブレイズ",
-          "odds": 14.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 4,
-          "horse": "タイセイソアリング",
-          "odds": 4.1
-        },
-        {
-          "position": 6,
-          "horseNumber": 3,
-          "horse": "イカルステソーロ",
-          "odds": 3.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "ケイジャーダ",
-          "odds": 99.3
-        },
-        {
-          "position": 8,
-          "horseNumber": 8,
-          "horse": "ルークスイテルム",
-          "odds": 191.7
-        }
-      ]
-    },
-    {
-      "raceId": 4030404,
-      "netKeibaRaceId": "202604030404",
-      "raceName": "2歳新馬",
-      "raceNumber": 4,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 2,
-          "horse": "チェスティーノ",
-          "odds": 1.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 6,
-          "horse": "ペントザリス",
-          "odds": 4.6
-        },
-        {
-          "position": 3,
-          "horseNumber": 9,
-          "horse": "テキサス",
-          "odds": 6.9
-        },
-        {
-          "position": 4,
-          "horseNumber": 8,
-          "horse": "ダディーズレガリア",
-          "odds": 8
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "ライヴテキーラ",
-          "odds": 95.1
-        },
-        {
-          "position": 6,
-          "horseNumber": 3,
-          "horse": "ガヤーズサムライ",
-          "odds": 39.9
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "オオルリ",
-          "odds": 132.8
-        },
-        {
-          "position": 8,
-          "horseNumber": 1,
-          "horse": "ヒズストーリー",
-          "odds": 130.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 7,
-          "horse": "マイネルウルカヌス",
-          "odds": 78.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 10,
-          "horse": "リアスハート",
-          "odds": 9.1
-        },
-        {
-          "position": 11,
-          "horseNumber": 4,
-          "horse": "キャッチアップ",
-          "odds": 65.4
-        }
-      ]
-    },
-    {
-      "raceId": 4030405,
-      "netKeibaRaceId": "202604030405",
-      "raceName": "3歳未勝利",
-      "raceNumber": 5,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 4,
-          "horse": "ステキサプライズ",
-          "odds": 27.4
-        },
-        {
-          "position": 2,
-          "horseNumber": 9,
-          "horse": "アリアス",
-          "odds": 13.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 11,
-          "horse": "オンナキュヌヴィ",
-          "odds": 5
-        },
-        {
-          "position": 4,
-          "horseNumber": 18,
-          "horse": "ミクロスギガース",
-          "odds": 27.5
-        },
-        {
-          "position": 5,
-          "horseNumber": 16,
-          "horse": "ペルウィクトール",
-          "odds": 2.5
-        },
-        {
-          "position": 6,
-          "horseNumber": 3,
-          "horse": "ゴッドレイ",
-          "odds": 16.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "セリエンクーニゲン",
-          "odds": 6.9
-        },
-        {
-          "position": 8,
-          "horseNumber": 13,
-          "horse": "ウインテラジーナ",
-          "odds": 5.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 17,
-          "horse": "エイシンイクサボシ",
-          "odds": 38.8
-        },
-        {
-          "position": 10,
-          "horseNumber": 10,
-          "horse": "ソルティアーラ",
-          "odds": 50
-        },
-        {
-          "position": 11,
-          "horseNumber": 8,
-          "horse": "カラーオブサクセス",
-          "odds": 83.1
-        },
-        {
-          "position": 12,
-          "horseNumber": 5,
-          "horse": "エナノムスメ",
-          "odds": 175.3
-        },
-        {
-          "position": 13,
-          "horseNumber": 6,
-          "horse": "ラウンドヒル",
-          "odds": 32
-        },
-        {
-          "position": 14,
-          "horseNumber": 15,
-          "horse": "ルディドゥゲンジ",
-          "odds": 167.3
-        },
-        {
-          "position": 15,
-          "horseNumber": 7,
-          "horse": "エフティヴェント",
-          "odds": 273.1
-        },
-        {
-          "position": 16,
-          "horseNumber": 2,
-          "horse": "チョコブラウニー",
-          "odds": 258.3
-        },
-        {
-          "position": 17,
-          "horseNumber": 12,
-          "horse": "ネオアンボウ",
-          "odds": 86.3
-        },
-        {
-          "position": 18,
-          "horseNumber": 14,
-          "horse": "ワインレッドハート",
-          "odds": 152
-        }
-      ]
-    },
-    {
-      "raceId": 4030406,
-      "netKeibaRaceId": "202604030406",
-      "raceName": "両津湾特別",
-      "raceNumber": 6,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 2,
-          "horse": "ビービーアジャイル",
-          "odds": 1.9
-        },
-        {
-          "position": 2,
-          "horseNumber": 7,
-          "horse": "トゥーザムーン",
-          "odds": 24.8
-        },
-        {
-          "position": 3,
-          "horseNumber": 9,
-          "horse": "ヴァイヴァーイ",
-          "odds": 15.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 13,
-          "horse": "クロドラバール",
-          "odds": 180.5
-        },
-        {
-          "position": 5,
-          "horseNumber": 1,
-          "horse": "ピコシー",
-          "odds": 52.8
-        },
-        {
-          "position": 6,
-          "horseNumber": 11,
-          "horse": "ジェーケーボンバー",
-          "odds": 146.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "スターシップ",
-          "odds": 7.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 10,
-          "horse": "フラッシング",
-          "odds": 136.4
-        },
-        {
-          "position": 9,
-          "horseNumber": 4,
-          "horse": "ニシノケンタマン",
-          "odds": 8.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 5,
-          "horse": "コパノエビータ",
-          "odds": 335.6
-        },
-        {
-          "position": 11,
-          "horseNumber": 6,
-          "horse": "アルベリック",
-          "odds": 76
-        },
-        {
-          "position": 12,
-          "horseNumber": 14,
-          "horse": "コスモコンフェルマ",
-          "odds": 8.2
-        },
-        {
-          "position": 13,
-          "horseNumber": 3,
-          "horse": "オクトーバーナイン",
-          "odds": 5.4
-        },
-        {
-          "position": 14,
-          "horseNumber": 12,
-          "horse": "マハナ",
-          "odds": 208.4
-        },
-        {
-          "position": 15,
-          "horseNumber": 15,
-          "horse": "ノルドヴェスト",
-          "odds": 78.3
-        }
-      ]
-    },
-    {
-      "raceId": 4030407,
-      "netKeibaRaceId": "202604030407",
-      "raceName": "日本海S",
-      "raceNumber": 7,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 1,
-          "horse": "シャドウメテオ",
-          "odds": 9
-        },
-        {
-          "position": 2,
-          "horseNumber": 2,
-          "horse": "ウインデイジー",
-          "odds": 32.3
-        },
-        {
-          "position": 3,
-          "horseNumber": 7,
-          "horse": "オストラヴァ",
-          "odds": 3.6
-        },
-        {
-          "position": 4,
-          "horseNumber": 5,
-          "horse": "サダムオプシス",
-          "odds": 4.4
-        },
-        {
-          "position": 5,
-          "horseNumber": 8,
-          "horse": "ベンサレム",
-          "odds": 14.9
-        },
-        {
-          "position": 6,
-          "horseNumber": 10,
-          "horse": "サトノパトリオット",
-          "odds": 5.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 3,
-          "horse": "チャリングクロス",
-          "odds": 3.5
-        },
-        {
-          "position": 8,
-          "horseNumber": 9,
-          "horse": "タイセイフェリーク",
-          "odds": 62.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 11,
-          "horse": "リンフレスカンテ",
-          "odds": 133.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 12,
-          "horse": "クリニクラウン",
-          "odds": 67.3
-        },
-        {
-          "position": 11,
-          "horseNumber": 6,
-          "horse": "ナムラフッカー",
-          "odds": 88.7
-        },
-        {
-          "position": 12,
-          "horseNumber": 4,
-          "horse": "シュバルツマサムネ",
-          "odds": 46
-        }
-      ]
-    },
-    {
-      "raceId": 4030408,
-      "netKeibaRaceId": "202604030408",
-      "raceName": "新潟記念",
-      "raceNumber": 8,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 5,
-          "horse": "ゾロアストロ",
-          "odds": 3.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 3,
-          "horse": "ロデオドライブ",
-          "odds": 3.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 8,
-          "horse": "ダノンシーマ",
-          "odds": 3.2
-        },
-        {
-          "position": 4,
-          "horseNumber": 2,
-          "horse": "サヴォーナ",
-          "odds": 26.5
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "アーバンシック",
-          "odds": 18.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 4,
-          "horse": "ドゥレッツァ",
-          "odds": 9.2
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "ボーンディスウェイ",
-          "odds": 85.1
-        },
-        {
-          "position": 8,
-          "horseNumber": 6,
-          "horse": "チェルヴィニア",
-          "odds": 15.5
-        },
-        {
-          "position": 9,
-          "horseNumber": 7,
-          "horse": "ジュンブロッサム",
-          "odds": 60.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 10,
-          "horse": "バレエマスター",
-          "odds": 36.9
-        },
-        {
-          "position": 11,
-          "horseNumber": 11,
-          "horse": "ステレンボッシュ",
-          "odds": 13.3
-        }
-      ]
-    },
-    {
-      "raceId": 4030409,
-      "netKeibaRaceId": "202604030409",
-      "raceName": "閃光特別",
-      "raceNumber": 9,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 18,
-          "horse": "ヴェントゥーラ",
-          "odds": 2.9
-        },
-        {
-          "position": 2,
-          "horseNumber": 17,
-          "horse": "ラトルシェ",
-          "odds": 36
-        },
-        {
-          "position": 3,
-          "horseNumber": 11,
-          "horse": "ビップムーラン",
-          "odds": 7.7
-        },
-        {
-          "position": 4,
-          "horseNumber": 12,
-          "horse": "レジーナローズ",
-          "odds": 12.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 16,
-          "horse": "スペルキャスター",
-          "odds": 8.3
-        },
-        {
-          "position": 6,
-          "horseNumber": 15,
-          "horse": "ミスエル",
-          "odds": 23.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 5,
-          "horse": "ファイツオン",
-          "odds": 34
-        },
-        {
-          "position": 8,
-          "horseNumber": 9,
-          "horse": "バンディート",
-          "odds": 57.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 1,
-          "horse": "カレンデュラ",
-          "odds": 13.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 14,
-          "horse": "ケンキョ",
-          "odds": 114.5
-        },
-        {
-          "position": 11,
-          "horseNumber": 7,
-          "horse": "リュウノタブーク",
-          "odds": 249.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 3,
-          "horse": "ゼンダンタカ",
-          "odds": 72.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 10,
-          "horse": "キントラダンサー",
-          "odds": 107.5
-        },
-        {
-          "position": 14,
-          "horseNumber": 8,
-          "horse": "ハニーローリエ",
-          "odds": 3.2
-        },
-        {
-          "position": 15,
-          "horseNumber": 4,
-          "horse": "フレッシュラン",
-          "odds": 326.9
-        },
-        {
-          "position": 16,
-          "horseNumber": 2,
-          "horse": "サトノアルペジオ",
-          "odds": 150.2
-        },
-        {
-          "position": 17,
-          "horseNumber": 13,
-          "horse": "ビーアイフォルテ",
-          "odds": 53.9
-        },
-        {
-          "position": 18,
-          "horseNumber": 6,
-          "horse": "エリカカリーナ",
-          "odds": 42.9
-        }
-      ]
-    },
-    {
-      "raceId": 4030410,
-      "netKeibaRaceId": "202604030410",
-      "raceName": "3歳未勝利",
-      "raceNumber": 10,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 5,
-          "horse": "クライングナウ",
-          "odds": 6.1
-        },
-        {
-          "position": 2,
-          "horseNumber": 10,
-          "horse": "サングラント",
-          "odds": 2.2
-        },
-        {
-          "position": 3,
-          "horseNumber": 4,
-          "horse": "パワポケウォーズ",
-          "odds": 27.4
-        },
-        {
-          "position": 4,
-          "horseNumber": 7,
-          "horse": "カノープス",
-          "odds": 81.4
-        },
-        {
-          "position": 5,
-          "horseNumber": 1,
-          "horse": "カーボフリオ",
-          "odds": 11.8
-        },
-        {
-          "position": 6,
-          "horseNumber": 6,
-          "horse": "ロジキセキ",
-          "odds": 3.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 8,
-          "horse": "ザンテソーロ",
-          "odds": 19.5
-        },
-        {
-          "position": 8,
-          "horseNumber": 3,
-          "horse": "アーティキュレート",
-          "odds": 38.2
-        },
-        {
-          "position": 9,
-          "horseNumber": 15,
-          "horse": "カフェプラウド",
-          "odds": 319.6
-        },
-        {
-          "position": 10,
-          "horseNumber": 12,
-          "horse": "サンタピア",
-          "odds": 25.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 2,
-          "horse": "ソナタムーンライト",
-          "odds": 134
-        },
-        {
-          "position": 12,
-          "horseNumber": 11,
-          "horse": "ヴァルク",
-          "odds": 270.6
-        },
-        {
-          "position": 13,
-          "horseNumber": 13,
-          "horse": "エイシンキーウィ",
-          "odds": 80
-        },
-        {
-          "position": 14,
-          "horseNumber": 9,
-          "horse": "ウモラダエピカ",
-          "odds": 13
-        },
-        {
-          "position": 15,
-          "horseNumber": 14,
-          "horse": "マジギレカレン",
-          "odds": 85.2
-        }
-      ]
-    },
-    {
-      "raceId": 4030411,
-      "netKeibaRaceId": "202604030411",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 11,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 10,
-          "horse": "タッセルノット",
-          "odds": 2.3
-        },
-        {
-          "position": 2,
-          "horseNumber": 8,
-          "horse": "ダーリングハースト",
-          "odds": 3.2
-        },
-        {
-          "position": 3,
-          "horseNumber": 11,
-          "horse": "シェーンシュティア",
-          "odds": 7.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 2,
-          "horse": "シアブリス",
-          "odds": 10.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 6,
-          "horse": "ニシノコマチムスメ",
-          "odds": 34.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 9,
-          "horse": "ケイツールピア",
-          "odds": 162.2
-        },
-        {
-          "position": 7,
-          "horseNumber": 12,
-          "horse": "ヴァリスマリネリス",
-          "odds": 12.8
-        },
-        {
-          "position": 8,
-          "horseNumber": 7,
-          "horse": "ハニーオーケストラ",
-          "odds": 110.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 13,
-          "horse": "ココソラーレ",
-          "odds": 121.7
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "ナックホワイト",
-          "odds": 14.6
-        },
-        {
-          "position": 11,
-          "horseNumber": 1,
-          "horse": "ブルバンビーナ",
-          "odds": 174.6
-        },
-        {
-          "position": 12,
-          "horseNumber": 3,
-          "horse": "スカイダンスタイム",
-          "odds": 459.3
-        },
-        {
-          "position": 13,
-          "horseNumber": 5,
-          "horse": "カンティーナ",
-          "odds": 14.4
-        }
-      ]
-    },
-    {
-      "raceId": 4030412,
-      "netKeibaRaceId": "202604030412",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 12,
-      "date": "2026-08-30",
-      "venue": "新潟",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 6,
-          "horse": "ジャックナダル",
-          "odds": 2.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 8,
-          "horse": "サトノエスケープ",
-          "odds": 3
-        },
-        {
-          "position": 3,
-          "horseNumber": 14,
-          "horse": "ラベンダーヘイズ",
-          "odds": 6.3
-        },
-        {
-          "position": 4,
-          "horseNumber": 1,
-          "horse": "ガルディーノ",
-          "odds": 14.1
-        },
-        {
-          "position": 5,
-          "horseNumber": 4,
-          "horse": "エテオクロス",
-          "odds": 28.1
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "ゴーゴーパンチ",
-          "odds": 14.7
-        },
-        {
-          "position": 7,
-          "horseNumber": 3,
-          "horse": "スリーコーズ",
-          "odds": 8.4
-        },
-        {
-          "position": 8,
-          "horseNumber": 10,
-          "horse": "ガンバレベアー",
-          "odds": 90.9
-        },
-        {
-          "position": 9,
-          "horseNumber": 9,
-          "horse": "スマートブル",
-          "odds": 84.2
-        },
-        {
-          "position": 10,
-          "horseNumber": 7,
-          "horse": "クラウンフリード",
-          "odds": 523.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 12,
-          "horse": "ナインオブレター",
-          "odds": 53.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 11,
-          "horse": "マルターズドン",
-          "odds": 37.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 15,
-          "horse": "ジェイエルライナー",
-          "odds": 388.3
-        },
-        {
-          "position": 14,
-          "horseNumber": 13,
-          "horse": "コンパクトファイト",
-          "odds": 172.7
-        },
-        {
-          "position": 15,
-          "horseNumber": 2,
-          "horse": "アイファージェット",
-          "odds": 363.3
-        }
-      ]
-    },
-    {
-      "raceId": 1020401,
-      "netKeibaRaceId": "202601020401",
-      "raceName": "3歳未勝利",
-      "raceNumber": 1,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 1,
-          "horse": "タガノシルフィー",
-          "odds": 5.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 4,
-          "horse": "テンレッドサン",
-          "odds": 12.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 7,
-          "horse": "エリカビアリッツ",
-          "odds": 3.8
-        },
-        {
-          "position": 4,
-          "horseNumber": 5,
-          "horse": "サンセリテ",
-          "odds": 27.5
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "ウォータースパウト",
-          "odds": 10.2
-        },
-        {
-          "position": 6,
-          "horseNumber": 14,
-          "horse": "コイバナ",
-          "odds": 16.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 12,
-          "horse": "ブライトエンジェル",
-          "odds": 3.3
-        },
-        {
-          "position": 8,
-          "horseNumber": 2,
-          "horse": "マーゴットクリュグ",
-          "odds": 18.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 8,
-          "horse": "タガノラヴズワン",
-          "odds": 44.5
-        },
-        {
-          "position": 10,
-          "horseNumber": 10,
-          "horse": "モンテパステル",
-          "odds": 80.4
-        },
-        {
-          "position": 11,
-          "horseNumber": 9,
-          "horse": "セントピュアベース",
-          "odds": 123.9
-        },
-        {
-          "position": 12,
-          "horseNumber": 6,
-          "horse": "ビレッジルイーザ",
-          "odds": 46.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 13,
-          "horse": "ジーティービキニ",
-          "odds": 10.3
-        },
-        {
-          "position": 14,
-          "horseNumber": 3,
-          "horse": "ゴーゴーエイミー",
-          "odds": 88.1
-        }
-      ]
-    },
-    {
-      "raceId": 1020402,
-      "netKeibaRaceId": "202601020402",
-      "raceName": "2歳未勝利",
-      "raceNumber": 2,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 13,
-          "horse": "ギャルズマインド",
-          "odds": 5.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 8,
-          "horse": "アルテクィーン",
-          "odds": 4.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 5,
-          "horse": "ミハテヌユメ",
-          "odds": 28.6
-        },
-        {
-          "position": 4,
-          "horseNumber": 12,
-          "horse": "ソニックアイル",
-          "odds": 1.7
-        },
-        {
-          "position": 5,
-          "horseNumber": 6,
-          "horse": "キャンドル",
-          "odds": 89.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 14,
-          "horse": "トーセンルルド",
-          "odds": 9.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 2,
-          "horse": "ヴィヴィアンリーチ",
-          "odds": 37.8
-        },
-        {
-          "position": 8,
-          "horseNumber": 11,
-          "horse": "インサイドストーム",
-          "odds": 266.7
-        },
-        {
-          "position": 9,
-          "horseNumber": 1,
-          "horse": "アワードリームス",
-          "odds": 199.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 10,
-          "horse": "アスコットペスカ",
-          "odds": 469
-        },
-        {
-          "position": 11,
-          "horseNumber": 9,
-          "horse": "パーフェクトゲーム",
-          "odds": 29.5
-        },
-        {
-          "position": 12,
-          "horseNumber": 4,
-          "horse": "トスカ",
-          "odds": 72.2
-        },
-        {
-          "position": 13,
-          "horseNumber": 3,
-          "horse": "ショパンコンクール",
-          "odds": 43.7
-        },
-        {
-          "position": 14,
-          "horseNumber": 7,
-          "horse": "ゲームチェンジャー",
-          "odds": 470.3
-        }
-      ]
-    },
-    {
-      "raceId": 1020403,
-      "netKeibaRaceId": "202601020403",
-      "raceName": "3歳未勝利",
-      "raceNumber": 3,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 4,
-          "horse": "ポップアップ",
-          "odds": 3.3
-        },
-        {
-          "position": 2,
-          "horseNumber": 12,
-          "horse": "クリコイーコ",
-          "odds": 78
-        },
-        {
-          "position": 3,
-          "horseNumber": 2,
-          "horse": "サクセスブルー",
-          "odds": 17.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "ヨドノサファイア",
-          "odds": 22.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "ダンツアラーム",
-          "odds": 81.8
-        },
-        {
-          "position": 6,
-          "horseNumber": 13,
-          "horse": "ジャストグレース",
-          "odds": 12
-        },
-        {
-          "position": 7,
-          "horseNumber": 7,
-          "horse": "チャーチルデュース",
-          "odds": 5.7
-        },
-        {
-          "position": 8,
-          "horseNumber": 14,
-          "horse": "ホウオウファラオ",
-          "odds": 6.3
-        },
-        {
-          "position": 9,
-          "horseNumber": 8,
-          "horse": "サンエンジェルス",
-          "odds": 7.7
-        },
-        {
-          "position": 10,
-          "horseNumber": 1,
-          "horse": "ペガサスウィンド",
-          "odds": 5.4
-        },
-        {
-          "position": 11,
-          "horseNumber": 9,
-          "horse": "モンテール",
-          "odds": 16.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 5,
-          "horse": "デルマテイネ",
-          "odds": 117.7
-        },
-        {
-          "position": 13,
-          "horseNumber": 3,
-          "horse": "ラスターヴァース",
-          "odds": 46.7
-        },
-        {
-          "position": 14,
-          "horseNumber": 10,
-          "horse": "ミアエッテ",
-          "odds": 184.8
-        }
-      ]
-    },
-    {
-      "raceId": 1020404,
-      "netKeibaRaceId": "202601020404",
-      "raceName": "3歳未勝利",
-      "raceNumber": 4,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 4,
-          "horse": "デルマフジ",
-          "odds": 3.8
-        },
-        {
-          "position": 2,
-          "horseNumber": 14,
-          "horse": "インテンスゲイズ",
-          "odds": 33.4
-        },
-        {
-          "position": 3,
-          "horseNumber": 15,
-          "horse": "エイシンリーガル",
-          "odds": 52.9
-        },
-        {
-          "position": 4,
-          "horseNumber": 7,
-          "horse": "ワダツミ",
-          "odds": 16
-        },
-        {
-          "position": 5,
-          "horseNumber": 11,
-          "horse": "アート",
-          "odds": 26.3
-        },
-        {
-          "position": 6,
-          "horseNumber": 12,
-          "horse": "カリドーラ",
-          "odds": 16
-        },
-        {
-          "position": 7,
-          "horseNumber": 3,
-          "horse": "コスモヘリアンサス",
-          "odds": 28.6
-        },
-        {
-          "position": 8,
-          "horseNumber": 2,
-          "horse": "ジリアート",
-          "odds": 35.1
-        },
-        {
-          "position": 9,
-          "horseNumber": 6,
-          "horse": "ギオンバヤシ",
-          "odds": 3.8
-        },
-        {
-          "position": 10,
-          "horseNumber": 9,
-          "horse": "コスモクラシック",
-          "odds": 7
-        },
-        {
-          "position": 11,
-          "horseNumber": 1,
-          "horse": "ダイシンパルス",
-          "odds": 167.5
-        },
-        {
-          "position": 12,
-          "horseNumber": 5,
-          "horse": "イデアジュアンイハ",
-          "odds": 358.1
-        },
-        {
-          "position": 13,
-          "horseNumber": 16,
-          "horse": "メイショウローゼ",
-          "odds": 10.4
-        },
-        {
-          "position": 14,
-          "horseNumber": 13,
-          "horse": "ロックフラワー",
-          "odds": 45.6
-        },
-        {
-          "position": 15,
-          "horseNumber": 10,
-          "horse": "メイショウライガ",
-          "odds": 6.6
-        },
-        {
-          "position": 16,
-          "horseNumber": 8,
-          "horse": "ネクストドア",
-          "odds": 31.4
-        }
-      ]
-    },
-    {
-      "raceId": 1020405,
-      "netKeibaRaceId": "202601020405",
-      "raceName": "2歳新馬",
-      "raceNumber": 5,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 3,
-          "horse": "ヴァンクライ",
-          "odds": 1.7
-        },
-        {
-          "position": 2,
-          "horseNumber": 6,
-          "horse": "イルリサット",
-          "odds": 2.6
-        },
-        {
-          "position": 3,
-          "horseNumber": 5,
-          "horse": "トーセンイルン",
-          "odds": 18.7
-        },
-        {
-          "position": 4,
-          "horseNumber": 4,
-          "horse": "コーズウルルン",
-          "odds": 57.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 8,
-          "horse": "トワイライトローズ",
-          "odds": 8.7
-        },
-        {
-          "position": 6,
-          "horseNumber": 7,
-          "horse": "ゴルタン",
-          "odds": 45.9
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "コスモノーチラス",
-          "odds": 16.6
-        },
-        {
-          "position": 8,
-          "horseNumber": 2,
-          "horse": "アイアムイガイニモ",
-          "odds": 28.7
-        }
-      ]
-    },
-    {
-      "raceId": 1020406,
-      "netKeibaRaceId": "202601020406",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 6,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 11,
-          "horse": "スリーケイ",
-          "odds": 6.1
-        },
-        {
-          "position": 2,
-          "horseNumber": 12,
-          "horse": "ルージュボニート",
-          "odds": 2.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 10,
-          "horse": "ヴェールミューズ",
-          "odds": 6
-        },
-        {
-          "position": 4,
-          "horseNumber": 2,
-          "horse": "ルージュリヴィエラ",
-          "odds": 11.3
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "ウィンターガーデン",
-          "odds": 24.3
-        },
-        {
-          "position": 6,
-          "horseNumber": 3,
-          "horse": "ライラックデューン",
-          "odds": 25.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 7,
-          "horse": "タイセイルビー",
-          "odds": 9
-        },
-        {
-          "position": 8,
-          "horseNumber": 5,
-          "horse": "サマースプラッシュ",
-          "odds": 371.6
-        },
-        {
-          "position": 9,
-          "horseNumber": 6,
-          "horse": "デルマサクラサク",
-          "odds": 6.4
-        },
-        {
-          "position": 10,
-          "horseNumber": 4,
-          "horse": "サイモンイロハニー",
-          "odds": 93.4
-        },
-        {
-          "position": 11,
-          "horseNumber": 8,
-          "horse": "ヤマヤロード",
-          "odds": 298.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 1,
-          "horse": "クロミ",
-          "odds": 127.1
-        }
-      ]
-    },
-    {
-      "raceId": 1020407,
-      "netKeibaRaceId": "202601020407",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 7,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 11,
-          "horse": "プルミエールパス",
-          "odds": 4.2
-        },
-        {
-          "position": 2,
-          "horseNumber": 7,
-          "horse": "ステラノヴァ",
-          "odds": 28.7
-        },
-        {
-          "position": 3,
-          "horseNumber": 8,
-          "horse": "ワイドデコラシオン",
-          "odds": 2.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 10,
-          "horse": "スパークルジョイ",
-          "odds": 41.1
-        },
-        {
-          "position": 5,
-          "horseNumber": 3,
-          "horse": "ヨドノゴールド",
-          "odds": 4
-        },
-        {
-          "position": 6,
-          "horseNumber": 12,
-          "horse": "メイショウハッブル",
-          "odds": 18.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 6,
-          "horse": "セイウンバジリスク",
-          "odds": 6.1
-        },
-        {
-          "position": 8,
-          "horseNumber": 4,
-          "horse": "アスコットアイ",
-          "odds": 54.3
-        },
-        {
-          "position": 9,
-          "horseNumber": 2,
-          "horse": "カップッチョ",
-          "odds": 191.4
-        },
-        {
-          "position": 10,
-          "horseNumber": 9,
-          "horse": "セイルロケット",
-          "odds": 29
-        },
-        {
-          "position": 11,
-          "horseNumber": 5,
-          "horse": "ラスベガスサイン",
-          "odds": 32.2
-        },
-        {
-          "position": 12,
-          "horseNumber": 1,
-          "horse": "ブライアーヒル",
-          "odds": 136.1
-        }
-      ]
-    },
-    {
-      "raceId": 1020408,
-      "netKeibaRaceId": "202601020408",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 8,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 12,
-          "horse": "ネッタイヤライ",
-          "odds": 2.9
-        },
-        {
-          "position": 2,
-          "horseNumber": 14,
-          "horse": "ルクスアドラー",
-          "odds": 4.8
-        },
-        {
-          "position": 3,
-          "horseNumber": 6,
-          "horse": "ファンクション",
-          "odds": 3.4
-        },
-        {
-          "position": 4,
-          "horseNumber": 11,
-          "horse": "ドラリズム",
-          "odds": 35.8
-        },
-        {
-          "position": 5,
-          "horseNumber": 2,
-          "horse": "メメボス",
-          "odds": 41.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 5,
-          "horse": "ユーティジャーニー",
-          "odds": 5.4
-        },
-        {
-          "position": 7,
-          "horseNumber": 4,
-          "horse": "クラウンアールシー",
-          "odds": 68.7
-        },
-        {
-          "position": 8,
-          "horseNumber": 7,
-          "horse": "テンユウ",
-          "odds": 12
-        },
-        {
-          "position": 9,
-          "horseNumber": 13,
-          "horse": "シェーンルスカ",
-          "odds": 278.6
-        },
-        {
-          "position": 10,
-          "horseNumber": 9,
-          "horse": "メイショウホダワラ",
-          "odds": 34.4
-        },
-        {
-          "position": 11,
-          "horseNumber": 10,
-          "horse": "スタードメイソン",
-          "odds": 52.1
-        },
-        {
-          "position": 12,
-          "horseNumber": 8,
-          "horse": "トクシージェネラル",
-          "odds": 118.8
-        },
-        {
-          "position": 13,
-          "horseNumber": 3,
-          "horse": "トリスティ",
-          "odds": 47.9
-        },
-        {
-          "position": 14,
-          "horseNumber": 1,
-          "horse": "ハネマン",
-          "odds": 235.9
-        }
-      ]
-    },
-    {
-      "raceId": 1020409,
-      "netKeibaRaceId": "202601020409",
-      "raceName": "3歳以上1勝クラス",
-      "raceNumber": 9,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 8,
-          "horse": "サマーナイト",
-          "odds": 4.5
-        },
-        {
-          "position": 2,
-          "horseNumber": 10,
-          "horse": "ブリオメンテ",
-          "odds": 3.8
-        },
-        {
-          "position": 3,
-          "horseNumber": 5,
-          "horse": "ホウオウバローロ",
-          "odds": 14.4
-        },
-        {
-          "position": 4,
-          "horseNumber": 6,
-          "horse": "デルマホダカ",
-          "odds": 79.9
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "チェイサー",
-          "odds": 4.4
-        },
-        {
-          "position": 6,
-          "horseNumber": 4,
-          "horse": "ステラデルークス",
-          "odds": 6.5
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "マテンロウカナロア",
-          "odds": 7.2
-        },
-        {
-          "position": 8,
-          "horseNumber": 3,
-          "horse": "フクシマブリルハム",
-          "odds": 13.8
-        },
-        {
-          "position": 9,
-          "horseNumber": 11,
-          "horse": "シックスパック",
-          "odds": 74.3
-        },
-        {
-          "position": 10,
-          "horseNumber": 7,
-          "horse": "イサギ",
-          "odds": 13.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 2,
-          "horse": "ウヌボレヤサン",
-          "odds": 99.3
-        }
-      ]
-    },
-    {
-      "raceId": 1020410,
-      "netKeibaRaceId": "202601020410",
-      "raceName": "HBC賞",
-      "raceNumber": 10,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 16,
-          "horse": "サトノワーグナー",
-          "odds": 3.6
-        },
-        {
-          "position": 2,
-          "horseNumber": 11,
-          "horse": "ファビュラススター",
-          "odds": 22.2
-        },
-        {
-          "position": 3,
-          "horseNumber": 5,
-          "horse": "スイミーユニバンス",
-          "odds": 39.1
-        },
-        {
-          "position": 4,
-          "horseNumber": 10,
-          "horse": "ララバニュルス",
-          "odds": 8.4
-        },
-        {
-          "position": 5,
-          "horseNumber": 12,
-          "horse": "デンプシー",
-          "odds": 3.6
-        },
-        {
-          "position": 6,
-          "horseNumber": 4,
-          "horse": "ルージュベルベット",
-          "odds": 14.7
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "カガラプンツェル",
-          "odds": 20.6
-        },
-        {
-          "position": 8,
-          "horseNumber": 13,
-          "horse": "フミサウンド",
-          "odds": 79.2
-        },
-        {
-          "position": 9,
-          "horseNumber": 9,
-          "horse": "プレセピオ",
-          "odds": 11.9
-        },
-        {
-          "position": 10,
-          "horseNumber": 8,
-          "horse": "ムチャスグラシアス",
-          "odds": 162.2
-        },
-        {
-          "position": 11,
-          "horseNumber": 15,
-          "horse": "シーグルロス",
-          "odds": 16.3
-        },
-        {
-          "position": 12,
-          "horseNumber": 14,
-          "horse": "ホウオウブースター",
-          "odds": 43.4
-        },
-        {
-          "position": 13,
-          "horseNumber": 3,
-          "horse": "バシレウスシチー",
-          "odds": 39.6
-        },
-        {
-          "position": 14,
-          "horseNumber": 7,
-          "horse": "セイウンデセオ",
-          "odds": 7.8
-        },
-        {
-          "position": 15,
-          "horseNumber": 2,
-          "horse": "ショウナンカリス",
-          "odds": 19.8
-        },
-        {
-          "position": 16,
-          "horseNumber": 6,
-          "horse": "コックオーヴァン",
-          "odds": 94.3
-        }
-      ]
-    },
-    {
-      "raceId": 1020411,
-      "netKeibaRaceId": "202601020411",
-      "raceName": "日高S",
-      "raceNumber": 11,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 2,
-          "horse": "ワタシマツワ",
-          "odds": 17.9
-        },
-        {
-          "position": 2,
-          "horseNumber": 13,
-          "horse": "モンドデラモーレ",
-          "odds": 4.1
-        },
-        {
-          "position": 3,
-          "horseNumber": 4,
-          "horse": "エフォートレス",
-          "odds": 8.5
-        },
-        {
-          "position": 4,
-          "horseNumber": 5,
-          "horse": "リゾートアイランド",
-          "odds": 21.2
-        },
-        {
-          "position": 5,
-          "horseNumber": 9,
-          "horse": "ダノンミッション",
-          "odds": 6.7
-        },
-        {
-          "position": 6,
-          "horseNumber": 7,
-          "horse": "サクセスアイ",
-          "odds": 44.3
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "アンビバレント",
-          "odds": 62.6
-        },
-        {
-          "position": 8,
-          "horseNumber": 6,
-          "horse": "エマヌエーレ",
-          "odds": 11.3
-        },
-        {
-          "position": 9,
-          "horseNumber": 10,
-          "horse": "エルマーゴ",
-          "odds": 6.2
-        },
-        {
-          "position": 10,
-          "horseNumber": 11,
-          "horse": "サンタアニタ",
-          "odds": 27.5
-        },
-        {
-          "position": 11,
-          "horseNumber": 8,
-          "horse": "トラペジスト",
-          "odds": 125.9
-        },
-        {
-          "position": 12,
-          "horseNumber": 3,
-          "horse": "マジックローズ",
-          "odds": 5.7
-        },
-        {
-          "position": 13,
-          "horseNumber": 12,
-          "horse": "パワーホール",
-          "odds": 14.5
-        },
-        {
-          "position": 14,
-          "horseNumber": 14,
-          "horse": "マテンロウサン",
-          "odds": 14.5
-        }
-      ]
-    },
-    {
-      "raceId": 1020412,
-      "netKeibaRaceId": "202601020412",
-      "raceName": "北辰特別",
-      "raceNumber": 12,
-      "date": "2026-08-30",
-      "venue": "札幌",
-      "finishers": [
-        {
-          "position": 1,
-          "horseNumber": 13,
-          "horse": "タケルフォーカス",
-          "odds": 11.1
-        },
-        {
-          "position": 2,
-          "horseNumber": 10,
-          "horse": "ワンダフルデイズ",
-          "odds": 6.5
-        },
-        {
-          "position": 3,
-          "horseNumber": 5,
-          "horse": "ディーリライズ",
-          "odds": 9.9
-        },
-        {
-          "position": 4,
-          "horseNumber": 11,
-          "horse": "ディベルティスマン",
-          "odds": 16.5
-        },
-        {
-          "position": 5,
-          "horseNumber": 6,
-          "horse": "ミッドタウンナイト",
-          "odds": 168.3
-        },
-        {
-          "position": 6,
-          "horseNumber": 12,
-          "horse": "テイクザクラウン",
-          "odds": 57.1
-        },
-        {
-          "position": 7,
-          "horseNumber": 1,
-          "horse": "ノリマル",
-          "odds": 5.1
-        },
-        {
-          "position": 8,
-          "horseNumber": 14,
-          "horse": "ドンテスタマスター",
-          "odds": 8.9
-        },
-        {
-          "position": 9,
-          "horseNumber": 4,
-          "horse": "クオンタムスター",
-          "odds": 2.1
-        },
-        {
-          "position": 10,
-          "horseNumber": 3,
-          "horse": "モルビド",
-          "odds": 36.4
-        },
-        {
-          "position": 11,
-          "horseNumber": 8,
-          "horse": "タビニュ",
-          "odds": 62.6
-        },
-        {
-          "position": 12,
-          "horseNumber": 2,
-          "horse": "ハバタクジユウニ",
-          "odds": 283.2
-        },
-        {
-          "position": 13,
-          "horseNumber": 7,
-          "horse": "ニューアライブ",
-          "odds": 297.5
-        },
-        {
-          "position": 14,
-          "horseNumber": 9,
-          "horse": "シーンオブドリーム",
-          "odds": 136.3
-        }
-      ]
-    },
     {
       "raceId": 6040101,
       "netKeibaRaceId": "202606040101",
@@ -41020,6 +34510,1170 @@
           "horseNumber": 16,
           "horse": "シャインズオンユー",
           "odds": 42.4
+        }
+      ]
+    },
+    {
+      "raceId": 7040101,
+      "netKeibaRaceId": "202607040101",
+      "raceName": "2歳未勝利",
+      "raceNumber": 1,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 6,
+          "horse": "パルフェクシオン",
+          "odds": 3
+        },
+        {
+          "position": 2,
+          "horseNumber": 12,
+          "horse": "バトルディーバ",
+          "odds": 32.7
+        },
+        {
+          "position": 3,
+          "horseNumber": 11,
+          "horse": "ライヴバーボン",
+          "odds": 2.2
+        },
+        {
+          "position": 4,
+          "horseNumber": 2,
+          "horse": "ジューンエアロ",
+          "odds": 21.6
+        },
+        {
+          "position": 5,
+          "horseNumber": 15,
+          "horse": "シャローフォレスト",
+          "odds": 5.2
+        },
+        {
+          "position": 6,
+          "horseNumber": 14,
+          "horse": "プレシャスローズ",
+          "odds": 155
+        },
+        {
+          "position": 7,
+          "horseNumber": 7,
+          "horse": "スカイランデヴー",
+          "odds": 14.7
+        },
+        {
+          "position": 8,
+          "horseNumber": 13,
+          "horse": "マヒナリヴァー",
+          "odds": 118.2
+        },
+        {
+          "position": 9,
+          "horseNumber": 4,
+          "horse": "イヴリーン",
+          "odds": 26.6
+        },
+        {
+          "position": 10,
+          "horseNumber": 9,
+          "horse": "ヘスティア",
+          "odds": 43.9
+        },
+        {
+          "position": 11,
+          "horseNumber": 3,
+          "horse": "テーオーローズ",
+          "odds": 59.7
+        },
+        {
+          "position": 12,
+          "horseNumber": 5,
+          "horse": "トモジャハナ",
+          "odds": 333.4
+        },
+        {
+          "position": 13,
+          "horseNumber": 1,
+          "horse": "クリコキアナ",
+          "odds": 25.4
+        },
+        {
+          "position": 14,
+          "horseNumber": 10,
+          "horse": "スターペスアサミ",
+          "odds": 106.3
+        },
+        {
+          "position": 15,
+          "horseNumber": 8,
+          "horse": "ホワイトパンサー",
+          "odds": 151.1
+        }
+      ]
+    },
+    {
+      "raceId": 7040102,
+      "netKeibaRaceId": "202607040102",
+      "raceName": "3歳以上1勝クラス",
+      "raceNumber": 2,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 2,
+          "horse": "フランキーバローズ",
+          "odds": 7.4
+        },
+        {
+          "position": 2,
+          "horseNumber": 13,
+          "horse": "ケイアイアマゾン",
+          "odds": 2.2
+        },
+        {
+          "position": 3,
+          "horseNumber": 6,
+          "horse": "エコロストーム",
+          "odds": 19.3
+        },
+        {
+          "position": 4,
+          "horseNumber": 14,
+          "horse": "ラテライト",
+          "odds": 34.2
+        },
+        {
+          "position": 5,
+          "horseNumber": 3,
+          "horse": "タリスマン",
+          "odds": 57.3
+        },
+        {
+          "position": 6,
+          "horseNumber": 7,
+          "horse": "ジャスフォール",
+          "odds": 93.4
+        },
+        {
+          "position": 7,
+          "horseNumber": 12,
+          "horse": "タガノランパート",
+          "odds": 4.6
+        },
+        {
+          "position": 8,
+          "horseNumber": 1,
+          "horse": "ベストブラザーズ",
+          "odds": 10.2
+        },
+        {
+          "position": 9,
+          "horseNumber": 8,
+          "horse": "ガムラスタン",
+          "odds": 22.9
+        },
+        {
+          "position": 10,
+          "horseNumber": 10,
+          "horse": "ウインドワンピース",
+          "odds": 286.2
+        },
+        {
+          "position": 11,
+          "horseNumber": 5,
+          "horse": "パーシャングレー",
+          "odds": 42.7
+        },
+        {
+          "position": 12,
+          "horseNumber": 9,
+          "horse": "ケンフィールド",
+          "odds": 100.4
+        },
+        {
+          "position": 13,
+          "horseNumber": 4,
+          "horse": "ソングコレクター",
+          "odds": 39.1
+        },
+        {
+          "position": 14,
+          "horseNumber": 11,
+          "horse": "サイモンセレーノ",
+          "odds": 7
+        }
+      ]
+    },
+    {
+      "raceId": 7040103,
+      "netKeibaRaceId": "202607040103",
+      "raceName": "3歳以上1勝クラス",
+      "raceNumber": 3,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 7,
+          "horse": "セルジュバローズ",
+          "odds": 18.7
+        },
+        {
+          "position": 2,
+          "horseNumber": 12,
+          "horse": "カフジクロミエ",
+          "odds": 7.5
+        },
+        {
+          "position": 3,
+          "horseNumber": 10,
+          "horse": "インディゴ",
+          "odds": 6.6
+        },
+        {
+          "position": 4,
+          "horseNumber": 11,
+          "horse": "トワイライトビュー",
+          "odds": 3.5
+        },
+        {
+          "position": 5,
+          "horseNumber": 6,
+          "horse": "マテンロウミラクル",
+          "odds": 9.2
+        },
+        {
+          "position": 6,
+          "horseNumber": 5,
+          "horse": "デュアルロール",
+          "odds": 18.6
+        },
+        {
+          "position": 7,
+          "horseNumber": 15,
+          "horse": "アルスマグナ",
+          "odds": 201.2
+        },
+        {
+          "position": 8,
+          "horseNumber": 1,
+          "horse": "ザングウィル",
+          "odds": 5.5
+        },
+        {
+          "position": 9,
+          "horseNumber": 9,
+          "horse": "ガイストライヒ",
+          "odds": 29.1
+        },
+        {
+          "position": 10,
+          "horseNumber": 14,
+          "horse": "メイショウサトノヒ",
+          "odds": 27.3
+        },
+        {
+          "position": 11,
+          "horseNumber": 3,
+          "horse": "ホウオウブライツ",
+          "odds": 98.6
+        },
+        {
+          "position": 12,
+          "horseNumber": 8,
+          "horse": "タイキプレジール",
+          "odds": 38.9
+        },
+        {
+          "position": 13,
+          "horseNumber": 4,
+          "horse": "クラウンアールシー",
+          "odds": 246.4
+        },
+        {
+          "position": 14,
+          "horseNumber": 2,
+          "horse": "メティエダール",
+          "odds": 6.2
+        },
+        {
+          "position": 15,
+          "horseNumber": 13,
+          "horse": "シュネーグロッケン",
+          "odds": 94.1
+        },
+        {
+          "position": 16,
+          "horseNumber": 16,
+          "horse": "ホールドミーワンス",
+          "odds": 173.8
+        }
+      ]
+    },
+    {
+      "raceId": 7040104,
+      "netKeibaRaceId": "202607040104",
+      "raceName": "2歳未勝利",
+      "raceNumber": 4,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 1,
+          "horse": "ホウキフジ",
+          "odds": 13.8
+        },
+        {
+          "position": 2,
+          "horseNumber": 10,
+          "horse": "サウンドミュー",
+          "odds": 36.7
+        },
+        {
+          "position": 3,
+          "horseNumber": 11,
+          "horse": "ジャンゴッド",
+          "odds": 6.9
+        },
+        {
+          "position": 4,
+          "horseNumber": 9,
+          "horse": "ナイトインチュニス",
+          "odds": 6.4
+        },
+        {
+          "position": 5,
+          "horseNumber": 5,
+          "horse": "ロインクロス",
+          "odds": 3.8
+        },
+        {
+          "position": 6,
+          "horseNumber": 6,
+          "horse": "ハクアイソー",
+          "odds": 38.7
+        },
+        {
+          "position": 7,
+          "horseNumber": 4,
+          "horse": "ジーティーイレブン",
+          "odds": 30.8
+        },
+        {
+          "position": 8,
+          "horseNumber": 12,
+          "horse": "ラガッタレアーレ",
+          "odds": 2.2
+        },
+        {
+          "position": 9,
+          "horseNumber": 7,
+          "horse": "トレビスドンナ",
+          "odds": 28.2
+        },
+        {
+          "position": 10,
+          "horseNumber": 8,
+          "horse": "ポネンテ",
+          "odds": 29.1
+        },
+        {
+          "position": 11,
+          "horseNumber": 2,
+          "horse": "コルシカ",
+          "odds": 50.3
+        },
+        {
+          "position": 12,
+          "horseNumber": 3,
+          "horse": "エクセルブリーズ",
+          "odds": 237.8
+        }
+      ]
+    },
+    {
+      "raceId": 7040105,
+      "netKeibaRaceId": "202607040105",
+      "raceName": "2歳未勝利",
+      "raceNumber": 5,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 15,
+          "horse": "サトノセブンス",
+          "odds": 3.2
+        },
+        {
+          "position": 2,
+          "horseNumber": 7,
+          "horse": "プリームスリール",
+          "odds": 4.1
+        },
+        {
+          "position": 3,
+          "horseNumber": 1,
+          "horse": "スロノス",
+          "odds": 8
+        },
+        {
+          "position": 4,
+          "horseNumber": 8,
+          "horse": "アモロロプーロ",
+          "odds": 10.4
+        },
+        {
+          "position": 5,
+          "horseNumber": 5,
+          "horse": "シャーロットタウン",
+          "odds": 18.8
+        },
+        {
+          "position": 6,
+          "horseNumber": 6,
+          "horse": "フェリシタル",
+          "odds": 26.1
+        },
+        {
+          "position": 7,
+          "horseNumber": 16,
+          "horse": "リリーギャラクシー",
+          "odds": 91.8
+        },
+        {
+          "position": 8,
+          "horseNumber": 13,
+          "horse": "コウサイリクリ",
+          "odds": 32.4
+        },
+        {
+          "position": 9,
+          "horseNumber": 2,
+          "horse": "ブラッグス",
+          "odds": 6.8
+        },
+        {
+          "position": 10,
+          "horseNumber": 17,
+          "horse": "エコロリンド",
+          "odds": 10.9
+        },
+        {
+          "position": 11,
+          "horseNumber": 12,
+          "horse": "ボワノワール",
+          "odds": 81.2
+        },
+        {
+          "position": 12,
+          "horseNumber": 14,
+          "horse": "ジョン",
+          "odds": 204.7
+        },
+        {
+          "position": 13,
+          "horseNumber": 10,
+          "horse": "コスモフラムオット",
+          "odds": 35.6
+        },
+        {
+          "position": 14,
+          "horseNumber": 18,
+          "horse": "ジーエゴイスト",
+          "odds": 40.7
+        },
+        {
+          "position": 15,
+          "horseNumber": 11,
+          "horse": "エッセンシャルサン",
+          "odds": 66.4
+        },
+        {
+          "position": 16,
+          "horseNumber": 9,
+          "horse": "フロックコート",
+          "odds": 237.7
+        },
+        {
+          "position": 17,
+          "horseNumber": 4,
+          "horse": "ハワイミソロジー",
+          "odds": 69
+        },
+        {
+          "position": 18,
+          "horseNumber": 3,
+          "horse": "ミラクルケリー",
+          "odds": 123.8
+        }
+      ]
+    },
+    {
+      "raceId": 7040106,
+      "netKeibaRaceId": "202607040106",
+      "raceName": "3歳以上1勝クラス",
+      "raceNumber": 6,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 2,
+          "horse": "エコロスパーダ",
+          "odds": 3
+        },
+        {
+          "position": 2,
+          "horseNumber": 10,
+          "horse": "ブルーメサンライズ",
+          "odds": 4.4
+        },
+        {
+          "position": 3,
+          "horseNumber": 14,
+          "horse": "スナークシャラク",
+          "odds": 4.9
+        },
+        {
+          "position": 4,
+          "horseNumber": 11,
+          "horse": "ゴールデンダガー",
+          "odds": 56
+        },
+        {
+          "position": 5,
+          "horseNumber": 12,
+          "horse": "カシノスパーク",
+          "odds": 69.7
+        },
+        {
+          "position": 6,
+          "horseNumber": 4,
+          "horse": "ソナタン",
+          "odds": 71
+        },
+        {
+          "position": 7,
+          "horseNumber": 13,
+          "horse": "ステイアンビシャス",
+          "odds": 5.3
+        },
+        {
+          "position": 8,
+          "horseNumber": 3,
+          "horse": "フォーオール",
+          "odds": 15.8
+        },
+        {
+          "position": 9,
+          "horseNumber": 7,
+          "horse": "オウケンサクラコ",
+          "odds": 124.2
+        },
+        {
+          "position": 10,
+          "horseNumber": 6,
+          "horse": "ヴァルカンテソーロ",
+          "odds": 42.8
+        },
+        {
+          "position": 11,
+          "horseNumber": 9,
+          "horse": "テイエムスターラン",
+          "odds": 11.1
+        },
+        {
+          "position": 12,
+          "horseNumber": 1,
+          "horse": "ウォーターエルピス",
+          "odds": 127.6
+        },
+        {
+          "position": 13,
+          "horseNumber": 8,
+          "horse": "ハイドパーク",
+          "odds": 18.6
+        },
+        {
+          "position": 14,
+          "horseNumber": 5,
+          "horse": "サヴマ",
+          "odds": 59.5
+        }
+      ]
+    },
+    {
+      "raceId": 7040107,
+      "netKeibaRaceId": "202607040107",
+      "raceName": "3歳以上1勝クラス",
+      "raceNumber": 7,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 6,
+          "horse": "スリーコーズ",
+          "odds": 4.7
+        },
+        {
+          "position": 2,
+          "horseNumber": 9,
+          "horse": "クリスタルタワー",
+          "odds": 10.9
+        },
+        {
+          "position": 3,
+          "horseNumber": 5,
+          "horse": "タイガーロード",
+          "odds": 8.9
+        },
+        {
+          "position": 4,
+          "horseNumber": 11,
+          "horse": "マイネルブリオン",
+          "odds": 41.5
+        },
+        {
+          "position": 5,
+          "horseNumber": 2,
+          "horse": "ワンウェイトゥヘル",
+          "odds": 21
+        },
+        {
+          "position": 6,
+          "horseNumber": 1,
+          "horse": "ジーティートゥルー",
+          "odds": 91.3
+        },
+        {
+          "position": 7,
+          "horseNumber": 4,
+          "horse": "ラッキーバック",
+          "odds": 6.1
+        },
+        {
+          "position": 8,
+          "horseNumber": 8,
+          "horse": "タマモヒロイン",
+          "odds": 105.2
+        },
+        {
+          "position": 9,
+          "horseNumber": 3,
+          "horse": "メイショウテリオス",
+          "odds": 15.3
+        },
+        {
+          "position": 10,
+          "horseNumber": 12,
+          "horse": "ディーエストッキー",
+          "odds": 9.3
+        },
+        {
+          "position": 10,
+          "horseNumber": 13,
+          "horse": "ペイシャクロス",
+          "odds": 16
+        },
+        {
+          "position": 12,
+          "horseNumber": 14,
+          "horse": "ゼンノフォトン",
+          "odds": 3.8
+        },
+        {
+          "position": 13,
+          "horseNumber": 10,
+          "horse": "シャインミラカナ",
+          "odds": 120
+        },
+        {
+          "position": 14,
+          "horseNumber": 7,
+          "horse": "ディヴァインスカイ",
+          "odds": 12.3
+        }
+      ]
+    },
+    {
+      "raceId": 7040108,
+      "netKeibaRaceId": "202607040108",
+      "raceName": "3歳以上1勝クラス",
+      "raceNumber": 8,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 15,
+          "horse": "アメテュストス",
+          "odds": 2.4
+        },
+        {
+          "position": 2,
+          "horseNumber": 2,
+          "horse": "ウインポセイドン",
+          "odds": 11.6
+        },
+        {
+          "position": 3,
+          "horseNumber": 13,
+          "horse": "ディアボリカドンナ",
+          "odds": 10.6
+        },
+        {
+          "position": 4,
+          "horseNumber": 17,
+          "horse": "フィンガーレイクス",
+          "odds": 3.8
+        },
+        {
+          "position": 5,
+          "horseNumber": 4,
+          "horse": "ジャグアール",
+          "odds": 128.8
+        },
+        {
+          "position": 6,
+          "horseNumber": 7,
+          "horse": "ユメシルベ",
+          "odds": 61
+        },
+        {
+          "position": 7,
+          "horseNumber": 18,
+          "horse": "タイセイアビオン",
+          "odds": 21
+        },
+        {
+          "position": 8,
+          "horseNumber": 9,
+          "horse": "トリニタリオ",
+          "odds": 8.8
+        },
+        {
+          "position": 9,
+          "horseNumber": 12,
+          "horse": "ヤマニンリンキング",
+          "odds": 172.8
+        },
+        {
+          "position": 10,
+          "horseNumber": 6,
+          "horse": "ウインマニフィーク",
+          "odds": 21.2
+        },
+        {
+          "position": 11,
+          "horseNumber": 11,
+          "horse": "ウインファヴォリ",
+          "odds": 46.8
+        },
+        {
+          "position": 12,
+          "horseNumber": 8,
+          "horse": "アドミラルシップ",
+          "odds": 26.3
+        },
+        {
+          "position": 13,
+          "horseNumber": 3,
+          "horse": "リアルセンター",
+          "odds": 52.3
+        },
+        {
+          "position": 14,
+          "horseNumber": 10,
+          "horse": "ワールドブレイヴ",
+          "odds": 88.4
+        },
+        {
+          "position": 15,
+          "horseNumber": 14,
+          "horse": "ワンダースアン",
+          "odds": 117.4
+        },
+        {
+          "position": 16,
+          "horseNumber": 1,
+          "horse": "グランツローゼ",
+          "odds": 205.6
+        },
+        {
+          "position": 17,
+          "horseNumber": 5,
+          "horse": "ハーディジェナー",
+          "odds": 84.5
+        },
+        {
+          "position": 18,
+          "horseNumber": 16,
+          "horse": "マイネルグレート",
+          "odds": 22.9
+        }
+      ]
+    },
+    {
+      "raceId": 7040109,
+      "netKeibaRaceId": "202607040109",
+      "raceName": "こうやまき賞",
+      "raceNumber": 9,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 4,
+          "horse": "インテルラゴス",
+          "odds": 2.4
+        },
+        {
+          "position": 2,
+          "horseNumber": 8,
+          "horse": "トップレイアー",
+          "odds": 3.1
+        },
+        {
+          "position": 3,
+          "horseNumber": 3,
+          "horse": "メイショウセイクウ",
+          "odds": 6
+        },
+        {
+          "position": 4,
+          "horseNumber": 5,
+          "horse": "サウンズオーサム",
+          "odds": 10.9
+        },
+        {
+          "position": 5,
+          "horseNumber": 7,
+          "horse": "スーサンコルティナ",
+          "odds": 4.5
+        },
+        {
+          "position": 6,
+          "horseNumber": 6,
+          "horse": "ベルヴェール",
+          "odds": 68.4
+        },
+        {
+          "position": 7,
+          "horseNumber": 1,
+          "horse": "キムケンシーサー",
+          "odds": 29.5
+        },
+        {
+          "position": 8,
+          "horseNumber": 2,
+          "horse": "ロックオンドーロ",
+          "odds": 115.2
+        }
+      ]
+    },
+    {
+      "raceId": 7040110,
+      "netKeibaRaceId": "202607040110",
+      "raceName": "中京日経賞",
+      "raceNumber": 10,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 1,
+          "horse": "ラヴアンドライク",
+          "odds": 18
+        },
+        {
+          "position": 2,
+          "horseNumber": 8,
+          "horse": "アンティスマ",
+          "odds": 3.3
+        },
+        {
+          "position": 3,
+          "horseNumber": 5,
+          "horse": "カルミアクラウン",
+          "odds": 33.7
+        },
+        {
+          "position": 4,
+          "horseNumber": 4,
+          "horse": "セレーノ",
+          "odds": 38.9
+        },
+        {
+          "position": 5,
+          "horseNumber": 11,
+          "horse": "ベルイストワール",
+          "odds": 24.4
+        },
+        {
+          "position": 6,
+          "horseNumber": 3,
+          "horse": "ヴァズレーヌ",
+          "odds": 18.6
+        },
+        {
+          "position": 7,
+          "horseNumber": 10,
+          "horse": "コンアフェット",
+          "odds": 52.5
+        },
+        {
+          "position": 8,
+          "horseNumber": 16,
+          "horse": "カロローザ",
+          "odds": 32.8
+        },
+        {
+          "position": 9,
+          "horseNumber": 15,
+          "horse": "ハヤブサオヒメサマ",
+          "odds": 85.6
+        },
+        {
+          "position": 10,
+          "horseNumber": 2,
+          "horse": "プウスカンドゥール",
+          "odds": 143.7
+        },
+        {
+          "position": 11,
+          "horseNumber": 12,
+          "horse": "エリーニック",
+          "odds": 4.4
+        },
+        {
+          "position": 12,
+          "horseNumber": 14,
+          "horse": "エイコーンドリーム",
+          "odds": 4.9
+        },
+        {
+          "position": 13,
+          "horseNumber": 13,
+          "horse": "マタミカンサン",
+          "odds": 13.9
+        },
+        {
+          "position": 14,
+          "horseNumber": 9,
+          "horse": "シェーラ",
+          "odds": 75
+        },
+        {
+          "position": 15,
+          "horseNumber": 7,
+          "horse": "タマモチョコチップ",
+          "odds": 15.5
+        }
+      ]
+    },
+    {
+      "raceId": 7040111,
+      "netKeibaRaceId": "202607040111",
+      "raceName": "飛騨S",
+      "raceNumber": 11,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 8,
+          "horse": "グローリーリンク",
+          "odds": 2.8
+        },
+        {
+          "position": 2,
+          "horseNumber": 3,
+          "horse": "キングメーカー",
+          "odds": 34.7
+        },
+        {
+          "position": 3,
+          "horseNumber": 5,
+          "horse": "ヴォーカライズ",
+          "odds": 5.2
+        },
+        {
+          "position": 4,
+          "horseNumber": 1,
+          "horse": "アウフヘーベン",
+          "odds": 7.2
+        },
+        {
+          "position": 5,
+          "horseNumber": 2,
+          "horse": "テラメリタ",
+          "odds": 10.9
+        },
+        {
+          "position": 6,
+          "horseNumber": 11,
+          "horse": "リゾートアイランド",
+          "odds": 57.7
+        },
+        {
+          "position": 7,
+          "horseNumber": 10,
+          "horse": "コムユンプリュム",
+          "odds": 13.4
+        },
+        {
+          "position": 8,
+          "horseNumber": 6,
+          "horse": "ネーヴェフレスカ",
+          "odds": 46.2
+        },
+        {
+          "position": 9,
+          "horseNumber": 7,
+          "horse": "ウィルオレオール",
+          "odds": 331
+        },
+        {
+          "position": 10,
+          "horseNumber": 4,
+          "horse": "アンドゥーリル",
+          "odds": 9.4
+        },
+        {
+          "position": 11,
+          "horseNumber": 12,
+          "horse": "ウォーターガーベラ",
+          "odds": 23.1
+        },
+        {
+          "position": 12,
+          "horseNumber": 9,
+          "horse": "ビップディラン",
+          "odds": 5.3
+        }
+      ]
+    },
+    {
+      "raceId": 7040112,
+      "netKeibaRaceId": "202607040112",
+      "raceName": "3歳以上1勝クラス",
+      "raceNumber": 12,
+      "date": "2026-12-05",
+      "venue": "中京",
+      "finishers": [
+        {
+          "position": 1,
+          "horseNumber": 11,
+          "horse": "チュウワメロディー",
+          "odds": 5.8
+        },
+        {
+          "position": 2,
+          "horseNumber": 1,
+          "horse": "フロンティエール",
+          "odds": 4.7
+        },
+        {
+          "position": 3,
+          "horseNumber": 14,
+          "horse": "ホーリーステップ",
+          "odds": 24.2
+        },
+        {
+          "position": 4,
+          "horseNumber": 4,
+          "horse": "ゴッドアイ",
+          "odds": 4.2
+        },
+        {
+          "position": 5,
+          "horseNumber": 10,
+          "horse": "エグジスタンス",
+          "odds": 8.5
+        },
+        {
+          "position": 6,
+          "horseNumber": 17,
+          "horse": "ザカリナン",
+          "odds": 66.5
+        },
+        {
+          "position": 7,
+          "horseNumber": 16,
+          "horse": "ミスターマーボー",
+          "odds": 11.3
+        },
+        {
+          "position": 8,
+          "horseNumber": 13,
+          "horse": "ビーチェマーレ",
+          "odds": 38.3
+        },
+        {
+          "position": 9,
+          "horseNumber": 6,
+          "horse": "ドーギッド",
+          "odds": 36.9
+        },
+        {
+          "position": 10,
+          "horseNumber": 15,
+          "horse": "エナジーショット",
+          "odds": 198.3
+        },
+        {
+          "position": 11,
+          "horseNumber": 18,
+          "horse": "サリュエ",
+          "odds": 14.7
+        },
+        {
+          "position": 12,
+          "horseNumber": 8,
+          "horse": "ルクスノア",
+          "odds": 47.7
+        },
+        {
+          "position": 13,
+          "horseNumber": 3,
+          "horse": "フルールジェンヌ",
+          "odds": 5.7
+        },
+        {
+          "position": 14,
+          "horseNumber": 9,
+          "horse": "フクノフィアーノン",
+          "odds": 68.8
+        },
+        {
+          "position": 15,
+          "horseNumber": 2,
+          "horse": "テルケンレンスキー",
+          "odds": 92.4
+        },
+        {
+          "position": 16,
+          "horseNumber": 12,
+          "horse": "ルージュミレネール",
+          "odds": 85.3
+        },
+        {
+          "position": 17,
+          "horseNumber": 7,
+          "horse": "スペードギニー",
+          "odds": 71.1
+        },
+        {
+          "position": 18,
+          "horseNumber": 5,
+          "horse": "ダングラール",
+          "odds": 346.4
         }
       ]
     }
