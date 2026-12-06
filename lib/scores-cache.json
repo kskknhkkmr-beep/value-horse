@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T03:29:01.667Z",
+  "fetchedAt": "2026-12-06T02:59:27.166Z",
   "source": "netkeiba db.netkeiba.com / race.sp.netkeiba.com",
   "scores": {
     "101010101": {
@@ -126975,1532 +126975,4060 @@
       "computedAt": "2026-08-29T23:53:28.517Z"
     },
     "704010101": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 67,
+      "pedigreeScore": 78,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 21,
+        "rides": 366
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010102": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 73,
+      "pedigreeScore": 73,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010103": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 40,
+      "pedigreeScore": 40,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 44,
+        "places": 92,
+        "rides": 667
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010104": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 33,
+      "pedigreeScore": 33,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010105": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 27,
+      "pedigreeScore": 27,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 33,
+        "rides": 379
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010106": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 38,
+      "pedigreeScore": 43,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 37,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010107": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 68,
+      "pedigreeScore": 64,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010108": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 29,
+      "pedigreeScore": 32,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010109": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 44,
+      "pedigreeScore": 73,
+      "jockeyScore": 58,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 107,
+        "rides": 635
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010110": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 60,
+      "pedigreeScore": 60,
+      "jockeyScore": 34,
+      "jockeyStats": {
+        "wins": 12,
+        "places": 28,
+        "rides": 268
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010111": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 78,
+      "pedigreeScore": 67,
+      "jockeyScore": 67,
+      "jockeyStats": {
+        "wins": 48,
+        "places": 78,
+        "rides": 460
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010112": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 35,
+      "pedigreeScore": 35,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010113": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 64,
+      "pedigreeScore": 64,
+      "jockeyScore": 24,
+      "jockeyStats": {
+        "wins": 5,
+        "places": 11,
+        "rides": 149
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010114": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 24,
+      "pedigreeScore": 26,
+      "jockeyScore": 17,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 19,
+        "rides": 425
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010115": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 71,
+      "pedigreeScore": 73,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010201": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 61,
+      "pedigreeScore": 76,
+      "jockeyScore": 17,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 19,
+        "rides": 425
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010202": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 61,
+      "pedigreeScore": 80,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010203": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 53,
+      "pedigreeScore": 56,
+      "jockeyScore": 3,
+      "jockeyStats": {
+        "wins": 0,
+        "places": 1,
+        "rides": 48
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010204": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 50,
+      "pedigreeScore": 38,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010205": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 33,
+      "pedigreeScore": 55,
+      "jockeyScore": 69,
+      "jockeyStats": {
+        "wins": 54,
+        "places": 123,
+        "rides": 584
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010206": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 50,
+      "pedigreeScore": 59,
+      "jockeyScore": 58,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 107,
+        "rides": 635
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010207": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 44,
+      "pedigreeScore": 53,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 37,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010208": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 42,
+      "pedigreeScore": 57,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010209": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 37,
+      "pedigreeScore": 48,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 33,
+        "rides": 379
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010210": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 36,
+      "pedigreeScore": 45,
+      "jockeyScore": 24,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 23,
+        "rides": 292
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010211": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 70,
+      "pedigreeScore": 75,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 20,
+        "places": 38,
+        "rides": 277
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010212": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 90,
+      "pedigreeScore": 84,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 44,
+        "places": 92,
+        "rides": 667
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010213": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 77,
+      "pedigreeScore": 69,
+      "jockeyScore": 25,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 36,
+        "rides": 395
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010214": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 40,
+      "pedigreeScore": 57,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010301": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 62,
+      "pedigreeScore": 71,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010302": {
       "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "pedigreeScore": 59,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 37,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010303": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 88,
+      "pedigreeScore": 84,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 44,
+        "rides": 355
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010304": {
-      "formScore": 65,
+      "formScore": 36,
       "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010305": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 69,
+      "pedigreeScore": 37,
+      "jockeyScore": 20,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 13,
+        "rides": 219
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010306": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 72,
+      "pedigreeScore": 69,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010307": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 28,
+      "pedigreeScore": 50,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010308": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 53,
+      "pedigreeScore": 68,
+      "jockeyScore": 67,
+      "jockeyStats": {
+        "wins": 48,
+        "places": 78,
+        "rides": 460
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010309": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 52,
+      "pedigreeScore": 78,
+      "jockeyScore": 69,
+      "jockeyStats": {
+        "wins": 54,
+        "places": 123,
+        "rides": 584
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010310": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 34,
+      "pedigreeScore": 58,
+      "jockeyScore": 62,
+      "jockeyStats": {
+        "wins": 41,
+        "places": 92,
+        "rides": 490
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010311": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 80,
+      "pedigreeScore": 77,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010312": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 66,
+      "pedigreeScore": 71,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 33,
+        "rides": 379
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010313": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 28,
+      "pedigreeScore": 43,
+      "jockeyScore": 22,
+      "jockeyStats": {
+        "wins": 8,
+        "places": 15,
+        "rides": 253
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010314": {
-      "formScore": 65,
+      "formScore": 58,
       "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010315": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 26,
+      "pedigreeScore": 37,
+      "jockeyScore": 51,
+      "jockeyStats": {
+        "wins": 25,
+        "places": 49,
+        "rides": 338
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010316": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 31,
+      "pedigreeScore": 46,
+      "jockeyScore": 20,
+      "jockeyStats": {
+        "wins": 8,
+        "places": 20,
+        "rides": 308
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010401": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 18,
+      "pedigreeScore": 18,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010402": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 44,
+      "pedigreeScore": 44,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010403": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 0,
+      "pedigreeScore": 0,
+      "jockeyScore": 29,
+      "jockeyStats": {
+        "wins": 13,
+        "places": 26,
+        "rides": 310
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010404": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 72,
+      "pedigreeScore": 71,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010405": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 92,
+      "pedigreeScore": 92,
+      "jockeyScore": 51,
+      "jockeyStats": {
+        "wins": 25,
+        "places": 49,
+        "rides": 338
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010406": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 38,
+      "pedigreeScore": 38,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 20,
+        "places": 38,
+        "rides": 277
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010407": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 18,
+      "pedigreeScore": 18,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010408": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 78,
+      "pedigreeScore": 80,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010409": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 74,
+      "pedigreeScore": 75,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010410": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 71,
+      "pedigreeScore": 71,
+      "jockeyScore": 67,
+      "jockeyStats": {
+        "wins": 48,
+        "places": 78,
+        "rides": 460
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010411": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 72,
+      "pedigreeScore": 63,
+      "jockeyScore": 58,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 107,
+        "rides": 635
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010412": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 89,
+      "pedigreeScore": 89,
+      "jockeyScore": 69,
+      "jockeyStats": {
+        "wins": 54,
+        "places": 123,
+        "rides": 584
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010501": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 53,
+      "pedigreeScore": 60,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010502": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 25,
+      "pedigreeScore": 28,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010503": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 7,
+      "pedigreeScore": 7,
+      "jockeyScore": 58,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 107,
+        "rides": 635
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010504": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 47,
+      "pedigreeScore": 47,
+      "jockeyScore": 67,
+      "jockeyStats": {
+        "wins": 48,
+        "places": 78,
+        "rides": 460
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010505": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 56,
+      "pedigreeScore": 60,
+      "jockeyScore": 69,
+      "jockeyStats": {
+        "wins": 54,
+        "places": 123,
+        "rides": 584
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010506": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 48,
+      "pedigreeScore": 51,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010507": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 62,
+      "pedigreeScore": 62,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010508": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 77,
+      "pedigreeScore": 72,
+      "jockeyScore": 29,
+      "jockeyStats": {
+        "wins": 13,
+        "places": 26,
+        "rides": 310
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010509": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 19,
+      "pedigreeScore": 17,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 33,
+        "rides": 379
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010510": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 55,
+      "pedigreeScore": 49,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010511": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 20,
+      "pedigreeScore": 20,
+      "jockeyScore": 52,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 16,
+        "rides": 92
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010512": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 30,
+      "pedigreeScore": 30,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 20,
+        "places": 38,
+        "rides": 277
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010513": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 48,
+      "pedigreeScore": 61,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010514": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 46,
+      "pedigreeScore": 43,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 37,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010515": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 80,
+      "pedigreeScore": 80,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 44,
+        "places": 92,
+        "rides": 667
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010516": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 41,
+      "pedigreeScore": 42,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010517": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 70,
+      "pedigreeScore": 66,
+      "jockeyScore": 51,
+      "jockeyStats": {
+        "wins": 25,
+        "places": 49,
+        "rides": 338
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010518": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 73,
+      "pedigreeScore": 73,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010601": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 25,
+      "pedigreeScore": 29,
+      "jockeyScore": 20,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 13,
+        "rides": 219
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010602": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 56,
+      "pedigreeScore": 66,
+      "jockeyScore": 24,
+      "jockeyStats": {
+        "wins": 5,
+        "places": 11,
+        "rides": 149
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010603": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 66,
+      "pedigreeScore": 75,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 31,
+        "rides": 300
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010604": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 28,
+      "pedigreeScore": 53,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010605": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 28,
+      "pedigreeScore": 48,
+      "jockeyScore": 17,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 19,
+        "rides": 425
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010606": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 48,
+      "pedigreeScore": 69,
+      "jockeyScore": 51,
+      "jockeyStats": {
+        "wins": 25,
+        "places": 49,
+        "rides": 338
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010607": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 42,
+      "pedigreeScore": 75,
+      "jockeyScore": 16,
+      "jockeyStats": {
+        "wins": 5,
+        "places": 16,
+        "rides": 279
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010608": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 55,
+      "pedigreeScore": 59,
+      "jockeyScore": 20,
+      "jockeyStats": {
+        "wins": 8,
+        "places": 20,
+        "rides": 308
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010609": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 60,
+      "pedigreeScore": 69,
+      "jockeyScore": 44,
+      "jockeyStats": {
+        "wins": 27,
+        "places": 48,
+        "rides": 408
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010610": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 59,
+      "pedigreeScore": 59,
+      "jockeyScore": 67,
+      "jockeyStats": {
+        "wins": 48,
+        "places": 78,
+        "rides": 460
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010611": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 45,
+      "pedigreeScore": 62,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 37,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010612": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 48,
+      "pedigreeScore": 61,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010613": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 76,
+      "pedigreeScore": 72,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010614": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 66,
+      "pedigreeScore": 67,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010701": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 86,
+      "pedigreeScore": 76,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010702": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 46,
+      "pedigreeScore": 57,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010703": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 47,
+      "pedigreeScore": 64,
+      "jockeyScore": 17,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 19,
+        "rides": 425
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010704": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 46,
+      "pedigreeScore": 57,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010705": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 51,
+      "pedigreeScore": 17,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 44,
+        "places": 92,
+        "rides": 667
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010706": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 58,
+      "pedigreeScore": 69,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010707": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 57,
+      "pedigreeScore": 63,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 31,
+        "rides": 300
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010708": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 37,
+      "pedigreeScore": 52,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 21,
+        "rides": 366
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010709": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 58,
+      "pedigreeScore": 46,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010710": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 42,
+      "pedigreeScore": 32,
+      "jockeyScore": 24,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 23,
+        "rides": 292
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010711": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 36,
+      "pedigreeScore": 34,
+      "jockeyScore": 44,
+      "jockeyStats": {
+        "wins": 27,
+        "places": 48,
+        "rides": 408
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010712": {
-      "formScore": 65,
+      "formScore": 60,
       "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010713": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 77,
+      "pedigreeScore": 62,
+      "jockeyScore": 29,
+      "jockeyStats": {
+        "wins": 13,
+        "places": 26,
+        "rides": 310
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010714": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 61,
+      "pedigreeScore": 58,
+      "jockeyScore": 67,
+      "jockeyStats": {
+        "wins": 48,
+        "places": 78,
+        "rides": 460
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010801": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 30,
+      "pedigreeScore": 33,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010802": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 69,
+      "pedigreeScore": 56,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010803": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 53,
+      "pedigreeScore": 44,
+      "jockeyScore": 44,
+      "jockeyStats": {
+        "wins": 27,
+        "places": 48,
+        "rides": 408
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010804": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 41,
+      "pedigreeScore": 54,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010805": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 29,
+      "pedigreeScore": 54,
+      "jockeyScore": 51,
+      "jockeyStats": {
+        "wins": 25,
+        "places": 49,
+        "rides": 338
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010806": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 68,
+      "pedigreeScore": 73,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010807": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 34,
+      "pedigreeScore": 42,
+      "jockeyScore": 20,
+      "jockeyStats": {
+        "wins": 8,
+        "places": 20,
+        "rides": 308
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010808": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 49,
+      "pedigreeScore": 57,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010809": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 95,
+      "pedigreeScore": 79,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010810": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 38,
+      "pedigreeScore": 50,
+      "jockeyScore": 62,
+      "jockeyStats": {
+        "wins": 41,
+        "places": 92,
+        "rides": 490
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010811": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 50,
+      "pedigreeScore": 62,
+      "jockeyScore": 19,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 11,
+        "rides": 214
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010812": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 56,
+      "pedigreeScore": 63,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 44,
+        "rides": 355
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010813": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 61,
+      "pedigreeScore": 76,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010814": {
       "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "pedigreeScore": 61,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 21,
+        "rides": 366
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010815": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 59,
+      "pedigreeScore": 64,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010816": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 52,
+      "pedigreeScore": 61,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 20,
+        "places": 38,
+        "rides": 277
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010817": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 81,
+      "pedigreeScore": 76,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010818": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 63,
+      "pedigreeScore": 82,
+      "jockeyScore": 67,
+      "jockeyStats": {
+        "wins": 48,
+        "places": 78,
+        "rides": 460
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010901": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 87,
+      "pedigreeScore": 84,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010902": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 88,
+      "pedigreeScore": 87,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010903": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 63,
+      "pedigreeScore": 70,
+      "jockeyScore": 51,
+      "jockeyStats": {
+        "wins": 25,
+        "places": 49,
+        "rides": 338
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010904": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 83,
+      "pedigreeScore": 77,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 44,
+        "rides": 355
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010905": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 95,
+      "pedigreeScore": 93,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010906": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 60,
+      "pedigreeScore": 68,
+      "jockeyScore": 22,
+      "jockeyStats": {
+        "wins": 8,
+        "places": 15,
+        "rides": 253
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010907": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 69,
+      "pedigreeScore": 75,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 44,
+        "places": 92,
+        "rides": 667
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704010908": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 72,
+      "pedigreeScore": 77,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011001": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 90,
+      "pedigreeScore": 81,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011002": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 39,
+      "pedigreeScore": 46,
+      "jockeyScore": 20,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 13,
+        "rides": 219
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011003": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 74,
+      "pedigreeScore": 73,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 37,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011004": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 46,
+      "pedigreeScore": 64,
+      "jockeyScore": 58,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 107,
+        "rides": 635
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011005": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 71,
+      "pedigreeScore": 75,
+      "jockeyScore": 69,
+      "jockeyStats": {
+        "wins": 54,
+        "places": 123,
+        "rides": 584
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011006": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 74,
+      "pedigreeScore": 77,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011007": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 94,
+      "pedigreeScore": 80,
+      "jockeyScore": 17,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 19,
+        "rides": 425
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011008": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 80,
+      "pedigreeScore": 72,
+      "jockeyScore": 34,
+      "jockeyStats": {
+        "wins": 12,
+        "places": 28,
+        "rides": 268
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011009": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 60,
+      "pedigreeScore": 63,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 21,
+        "rides": 366
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011010": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 60,
+      "pedigreeScore": 71,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011011": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 61,
+      "pedigreeScore": 58,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 44,
+        "rides": 355
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011012": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 80,
+      "pedigreeScore": 83,
+      "jockeyScore": 67,
+      "jockeyStats": {
+        "wins": 48,
+        "places": 78,
+        "rides": 460
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011013": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 86,
+      "pedigreeScore": 76,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011014": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 87,
+      "pedigreeScore": 82,
+      "jockeyScore": 52,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 16,
+        "rides": 92
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011015": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 59,
+      "pedigreeScore": 67,
+      "jockeyScore": 51,
+      "jockeyStats": {
+        "wins": 25,
+        "places": 49,
+        "rides": 338
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011016": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 31,
+      "pedigreeScore": 50,
+      "jockeyScore": 33,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 45,
+        "rides": 466
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011101": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 81,
+      "pedigreeScore": 73,
+      "jockeyScore": 58,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 107,
+        "rides": 635
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011102": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 81,
+      "pedigreeScore": 81,
+      "jockeyScore": 33,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 45,
+        "rides": 466
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011103": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 44,
+      "pedigreeScore": 53,
+      "jockeyScore": 51,
+      "jockeyStats": {
+        "wins": 25,
+        "places": 49,
+        "rides": 338
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011104": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 57,
+      "pedigreeScore": 73,
+      "jockeyScore": 20,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 13,
+        "rides": 219
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011105": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 83,
+      "pedigreeScore": 89,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011106": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 33,
+      "pedigreeScore": 57,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 44,
+        "places": 92,
+        "rides": 667
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011107": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 32,
+      "pedigreeScore": 42,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011108": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 89,
+      "pedigreeScore": 88,
+      "jockeyScore": 62,
+      "jockeyStats": {
+        "wins": 41,
+        "places": 92,
+        "rides": 490
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011109": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 88,
+      "pedigreeScore": 84,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 20,
+        "places": 38,
+        "rides": 277
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011110": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 75,
+      "pedigreeScore": 72,
+      "jockeyScore": 53,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 124,
+        "rides": 744
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011111": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 47,
+      "pedigreeScore": 69,
+      "jockeyScore": 69,
+      "jockeyStats": {
+        "wins": 54,
+        "places": 123,
+        "rides": 584
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011112": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 49,
+      "pedigreeScore": 52,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011201": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 84,
+      "pedigreeScore": 83,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 33,
+        "rides": 379
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011202": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 27,
+      "pedigreeScore": 46,
+      "jockeyScore": 11,
+      "jockeyStats": {
+        "wins": 3,
+        "places": 11,
+        "rides": 268
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011203": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 46,
+      "pedigreeScore": 57,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011204": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 85,
+      "pedigreeScore": 83,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011205": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 46,
+      "pedigreeScore": 39,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 21,
+        "rides": 366
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011206": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 42,
+      "pedigreeScore": 42,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011207": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 41,
+      "pedigreeScore": 36,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011208": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 51,
+      "pedigreeScore": 52,
+      "jockeyScore": 24,
+      "jockeyStats": {
+        "wins": 5,
+        "places": 11,
+        "rides": 149
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011209": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 91,
+      "pedigreeScore": 84,
+      "jockeyScore": 41,
+      "jockeyStats": {
+        "wins": 23,
+        "places": 64,
+        "rides": 464
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011210": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 83,
+      "pedigreeScore": 85,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 44,
+        "places": 92,
+        "rides": 667
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011211": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 86,
+      "pedigreeScore": 84,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 37,
+        "rides": 424
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011212": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 14,
+      "pedigreeScore": 29,
+      "jockeyScore": 29,
+      "jockeyStats": {
+        "wins": 13,
+        "places": 26,
+        "rides": 310
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011213": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 54,
+      "pedigreeScore": 58,
+      "jockeyScore": 44,
+      "jockeyStats": {
+        "wins": 27,
+        "places": 48,
+        "rides": 408
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011214": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 45,
+      "pedigreeScore": 56,
+      "jockeyScore": 25,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 36,
+        "rides": 395
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011215": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 17,
+      "pedigreeScore": 37,
+      "jockeyScore": 35,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 52,
+        "rides": 519
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011216": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 73,
+      "pedigreeScore": 83,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011217": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 60,
+      "pedigreeScore": 63,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 31,
+        "rides": 300
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704011218": {
+      "formScore": 66,
+      "pedigreeScore": 70,
+      "jockeyScore": 62,
+      "jockeyStats": {
+        "wins": 41,
+        "places": 92,
+        "rides": 490
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020101": {
+      "formScore": 40,
+      "pedigreeScore": 32,
+      "jockeyScore": 23,
+      "jockeyStats": {
+        "wins": 2,
+        "places": 5,
+        "rides": 66
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020102": {
+      "formScore": 57,
+      "pedigreeScore": 57,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020103": {
+      "formScore": 59,
+      "pedigreeScore": 70,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 14,
+        "rides": 315
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020104": {
+      "formScore": 68,
+      "pedigreeScore": 80,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 79,
+        "places": 130,
+        "rides": 560
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020105": {
+      "formScore": 43,
+      "pedigreeScore": 43,
+      "jockeyScore": 107,
+      "jockeyStats": {
+        "wins": 129,
+        "places": 222,
+        "rides": 791
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020106": {
       "formScore": 65,
       "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "jockeyScore": 25,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 36,
+        "rides": 395
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020107": {
+      "formScore": 60,
+      "pedigreeScore": 60,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020108": {
+      "formScore": 31,
+      "pedigreeScore": 25,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020109": {
+      "formScore": 40,
+      "pedigreeScore": 30,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020110": {
+      "formScore": 20,
+      "pedigreeScore": 20,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020111": {
+      "formScore": 45,
+      "pedigreeScore": 41,
+      "jockeyScore": 105,
+      "jockeyStats": {
+        "wins": 93,
+        "places": 169,
+        "rides": 597
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020201": {
+      "formScore": 32,
+      "pedigreeScore": 35,
+      "jockeyScore": 6,
+      "jockeyStats": {
+        "wins": 1,
+        "places": 3,
+        "rides": 135
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020202": {
+      "formScore": 46,
+      "pedigreeScore": 68,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020203": {
+      "formScore": 80,
+      "pedigreeScore": 84,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020204": {
+      "formScore": 42,
+      "pedigreeScore": 68,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020205": {
+      "formScore": 66,
+      "pedigreeScore": 73,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020206": {
+      "formScore": 39,
+      "pedigreeScore": 44,
+      "jockeyScore": 25,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 36,
+        "rides": 395
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020207": {
+      "formScore": 61,
+      "pedigreeScore": 66,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 21,
+        "rides": 366
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020208": {
+      "formScore": 63,
+      "pedigreeScore": 58,
+      "jockeyScore": 105,
+      "jockeyStats": {
+        "wins": 93,
+        "places": 169,
+        "rides": 597
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020209": {
+      "formScore": 38,
+      "pedigreeScore": 46,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 14,
+        "rides": 315
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020210": {
+      "formScore": 82,
+      "pedigreeScore": 79,
+      "jockeyScore": 107,
+      "jockeyStats": {
+        "wins": 129,
+        "places": 222,
+        "rides": 791
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020211": {
+      "formScore": 79,
+      "pedigreeScore": 86,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020212": {
+      "formScore": 56,
+      "pedigreeScore": 50,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 108,
+        "rides": 752
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020301": {
+      "formScore": 58,
+      "pedigreeScore": 76,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020302": {
+      "formScore": 43,
+      "pedigreeScore": 43,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020303": {
+      "formScore": 61,
+      "pedigreeScore": 50,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020304": {
+      "formScore": 39,
+      "pedigreeScore": 45,
+      "jockeyScore": 17,
+      "jockeyStats": {
+        "wins": 2,
+        "places": 7,
+        "rides": 110
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020305": {
+      "formScore": 56,
+      "pedigreeScore": 48,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020306": {
+      "formScore": 52,
+      "pedigreeScore": 52,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 79,
+        "places": 130,
+        "rides": 560
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020307": {
+      "formScore": 72,
+      "pedigreeScore": 86,
+      "jockeyScore": 107,
+      "jockeyStats": {
+        "wins": 129,
+        "places": 222,
+        "rides": 791
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020308": {
+      "formScore": 59,
+      "pedigreeScore": 52,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020309": {
+      "formScore": 36,
+      "pedigreeScore": 46,
+      "jockeyScore": 44,
+      "jockeyStats": {
+        "wins": 27,
+        "places": 48,
+        "rides": 408
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020310": {
+      "formScore": 59,
+      "pedigreeScore": 48,
+      "jockeyScore": 29,
+      "jockeyStats": {
+        "wins": 13,
+        "places": 26,
+        "rides": 310
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020311": {
+      "formScore": 59,
+      "pedigreeScore": 70,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020401": {
+      "formScore": 43,
+      "pedigreeScore": 49,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 14,
+        "rides": 315
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020402": {
+      "formScore": 67,
+      "pedigreeScore": 67,
+      "jockeyScore": 95,
+      "jockeyStats": {
+        "wins": 80,
+        "places": 180,
+        "rides": 618
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020403": {
+      "formScore": 88,
+      "pedigreeScore": 88,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 79,
+        "places": 130,
+        "rides": 560
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020404": {
+      "formScore": 64,
+      "pedigreeScore": 67,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020405": {
+      "formScore": 82,
+      "pedigreeScore": 82,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020406": {
+      "formScore": 36,
+      "pedigreeScore": 43,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 21,
+        "rides": 366
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020407": {
+      "formScore": 67,
+      "pedigreeScore": 67,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020408": {
+      "formScore": 66,
+      "pedigreeScore": 69,
+      "jockeyScore": 107,
+      "jockeyStats": {
+        "wins": 129,
+        "places": 222,
+        "rides": 791
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020409": {
+      "formScore": 93,
+      "pedigreeScore": 93,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020410": {
+      "formScore": 36,
+      "pedigreeScore": 36,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 50,
+        "rides": 381
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020411": {
+      "formScore": 66,
+      "pedigreeScore": 77,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 108,
+        "rides": 752
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020412": {
+      "formScore": 73,
+      "pedigreeScore": 73,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020413": {
+      "formScore": 79,
+      "pedigreeScore": 75,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 72,
+        "places": 133,
+        "rides": 533
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020414": {
+      "formScore": 23,
+      "pedigreeScore": 35,
+      "jockeyScore": 17,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 19,
+        "rides": 425
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020415": {
+      "formScore": 42,
+      "pedigreeScore": 42,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020416": {
+      "formScore": 73,
+      "pedigreeScore": 73,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020417": {
+      "formScore": 85,
+      "pedigreeScore": 87,
+      "jockeyScore": 185,
+      "jockeyStats": {
+        "wins": 163,
+        "places": 259,
+        "rides": 562
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020418": {
+      "formScore": 87,
+      "pedigreeScore": 87,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020501": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020502": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 185,
+      "jockeyStats": {
+        "wins": 163,
+        "places": 259,
+        "rides": 562
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020503": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 108,
+        "rides": 752
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020504": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020505": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020506": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020507": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020508": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020509": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 147,
+      "jockeyStats": {
+        "wins": 101,
+        "places": 196,
+        "rides": 474
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020601": {
+      "formScore": 50,
+      "pedigreeScore": 56,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 50,
+        "rides": 381
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020602": {
+      "formScore": 50,
+      "pedigreeScore": 70,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020603": {
+      "formScore": 52,
+      "pedigreeScore": 51,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020604": {
+      "formScore": 89,
+      "pedigreeScore": 88,
+      "jockeyScore": 6,
+      "jockeyStats": {
+        "wins": 1,
+        "places": 3,
+        "rides": 135
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020605": {
+      "formScore": 77,
+      "pedigreeScore": 70,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020606": {
+      "formScore": 52,
+      "pedigreeScore": 64,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020607": {
+      "formScore": 69,
+      "pedigreeScore": 60,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020608": {
+      "formScore": 65,
+      "pedigreeScore": 72,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 108,
+        "rides": 752
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020609": {
+      "formScore": 60,
+      "pedigreeScore": 68,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020610": {
+      "formScore": 21,
+      "pedigreeScore": 49,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020611": {
+      "formScore": 92,
+      "pedigreeScore": 85,
+      "jockeyScore": 95,
+      "jockeyStats": {
+        "wins": 80,
+        "places": 180,
+        "rides": 618
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020612": {
+      "formScore": 57,
+      "pedigreeScore": 67,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020613": {
+      "formScore": 37,
+      "pedigreeScore": 54,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020701": {
+      "formScore": 55,
+      "pedigreeScore": 52,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020702": {
+      "formScore": 88,
+      "pedigreeScore": 90,
+      "jockeyScore": 185,
+      "jockeyStats": {
+        "wins": 163,
+        "places": 259,
+        "rides": 562
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020703": {
+      "formScore": 40,
+      "pedigreeScore": 55,
+      "jockeyScore": 95,
+      "jockeyStats": {
+        "wins": 80,
+        "places": 180,
+        "rides": 618
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020704": {
+      "formScore": 59,
+      "pedigreeScore": 64,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020705": {
+      "formScore": 69,
+      "pedigreeScore": 63,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 72,
+        "places": 133,
+        "rides": 533
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020706": {
+      "formScore": 53,
+      "pedigreeScore": 62,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020707": {
+      "formScore": 60,
+      "pedigreeScore": 74,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 79,
+        "places": 130,
+        "rides": 560
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020708": {
+      "formScore": 30,
+      "pedigreeScore": 37,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020709": {
+      "formScore": 70,
+      "pedigreeScore": 62,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020710": {
+      "formScore": 31,
+      "pedigreeScore": 42,
+      "jockeyScore": 19,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 11,
+        "rides": 214
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020711": {
+      "formScore": 56,
+      "pedigreeScore": 67,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 108,
+        "rides": 752
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020712": {
+      "formScore": 57,
+      "pedigreeScore": 56,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020713": {
+      "formScore": 74,
+      "pedigreeScore": 87,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 19,
+        "places": 39,
+        "rides": 349
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020714": {
+      "formScore": 54,
+      "pedigreeScore": 68,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020715": {
+      "formScore": 84,
+      "pedigreeScore": 82,
+      "jockeyScore": 107,
+      "jockeyStats": {
+        "wins": 129,
+        "places": 222,
+        "rides": 791
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020716": {
+      "formScore": 93,
+      "pedigreeScore": 86,
+      "jockeyScore": 24,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 23,
+        "rides": 292
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020801": {
+      "formScore": 31,
+      "pedigreeScore": 47,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 14,
+        "rides": 315
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020802": {
+      "formScore": 9,
+      "pedigreeScore": 35,
+      "jockeyScore": 18,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 21,
+        "rides": 366
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020803": {
+      "formScore": 81,
+      "pedigreeScore": 75,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020804": {
+      "formScore": 65,
+      "pedigreeScore": 78,
+      "jockeyScore": 25,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 36,
+        "rides": 395
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020805": {
+      "formScore": 85,
+      "pedigreeScore": 86,
+      "jockeyScore": 185,
+      "jockeyStats": {
+        "wins": 163,
+        "places": 259,
+        "rides": 562
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020806": {
+      "formScore": 62,
+      "pedigreeScore": 79,
+      "jockeyScore": 19,
+      "jockeyStats": {
+        "wins": 6,
+        "places": 11,
+        "rides": 214
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020807": {
+      "formScore": 50,
+      "pedigreeScore": 57,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020808": {
+      "formScore": 24,
+      "pedigreeScore": 44,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020809": {
+      "formScore": 41,
+      "pedigreeScore": 70,
+      "jockeyScore": 17,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 19,
+        "rides": 425
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020810": {
+      "formScore": 37,
+      "pedigreeScore": 51,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 108,
+        "rides": 752
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020811": {
+      "formScore": 21,
+      "pedigreeScore": 16,
+      "jockeyScore": 8,
+      "jockeyStats": {
+        "wins": 1,
+        "places": 8,
+        "rides": 203
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020901": {
+      "formScore": 73,
+      "pedigreeScore": 80,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 44,
+        "rides": 355
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020902": {
+      "formScore": 57,
+      "pedigreeScore": 61,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020903": {
+      "formScore": 38,
+      "pedigreeScore": 48,
+      "jockeyScore": 25,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 36,
+        "rides": 395
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020904": {
+      "formScore": 74,
+      "pedigreeScore": 71,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 108,
+        "rides": 752
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020905": {
+      "formScore": 61,
+      "pedigreeScore": 58,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020906": {
+      "formScore": 56,
+      "pedigreeScore": 64,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 72,
+        "places": 133,
+        "rides": 533
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020907": {
+      "formScore": 23,
+      "pedigreeScore": 59,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020908": {
+      "formScore": 65,
+      "pedigreeScore": 65,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020909": {
+      "formScore": 32,
+      "pedigreeScore": 42,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020910": {
+      "formScore": 64,
+      "pedigreeScore": 66,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 50,
+        "rides": 381
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020911": {
+      "formScore": 48,
+      "pedigreeScore": 68,
+      "jockeyScore": 22,
+      "jockeyStats": {
+        "wins": 8,
+        "places": 15,
+        "rides": 253
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020912": {
+      "formScore": 64,
+      "pedigreeScore": 74,
+      "jockeyScore": 24,
+      "jockeyStats": {
+        "wins": 9,
+        "places": 23,
+        "rides": 292
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020913": {
+      "formScore": 69,
+      "pedigreeScore": 47,
+      "jockeyScore": 27,
+      "jockeyStats": {
+        "wins": 14,
+        "places": 40,
+        "rides": 429
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020914": {
+      "formScore": 64,
+      "pedigreeScore": 59,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020915": {
+      "formScore": 85,
+      "pedigreeScore": 82,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 79,
+        "places": 130,
+        "rides": 560
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020916": {
+      "formScore": 52,
+      "pedigreeScore": 63,
+      "jockeyScore": 107,
+      "jockeyStats": {
+        "wins": 129,
+        "places": 222,
+        "rides": 791
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020917": {
+      "formScore": 74,
+      "pedigreeScore": 64,
+      "jockeyScore": 8,
+      "jockeyStats": {
+        "wins": 1,
+        "places": 8,
+        "rides": 203
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704020918": {
+      "formScore": 50,
+      "pedigreeScore": 50,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021001": {
+      "formScore": 48,
+      "pedigreeScore": 57,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021002": {
+      "formScore": 31,
+      "pedigreeScore": 36,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021003": {
+      "formScore": 56,
+      "pedigreeScore": 63,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021004": {
+      "formScore": 90,
+      "pedigreeScore": 89,
+      "jockeyScore": 185,
+      "jockeyStats": {
+        "wins": 163,
+        "places": 259,
+        "rides": 562
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021005": {
+      "formScore": 86,
+      "pedigreeScore": 82,
+      "jockeyScore": 95,
+      "jockeyStats": {
+        "wins": 80,
+        "places": 180,
+        "rides": 618
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021006": {
+      "formScore": 67,
+      "pedigreeScore": 74,
+      "jockeyScore": 107,
+      "jockeyStats": {
+        "wins": 129,
+        "places": 222,
+        "rides": 791
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021007": {
+      "formScore": 51,
+      "pedigreeScore": 64,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021008": {
+      "formScore": 35,
+      "pedigreeScore": 50,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021009": {
+      "formScore": 53,
+      "pedigreeScore": 59,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 72,
+        "places": 133,
+        "rides": 533
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021010": {
+      "formScore": 72,
+      "pedigreeScore": 60,
+      "jockeyScore": 105,
+      "jockeyStats": {
+        "wins": 93,
+        "places": 169,
+        "rides": 597
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021011": {
+      "formScore": 86,
+      "pedigreeScore": 74,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021012": {
+      "formScore": 45,
+      "pedigreeScore": 65,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021101": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 83,
+      "pedigreeScore": 70,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 63,
+        "places": 115,
+        "rides": 657
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021102": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 58,
+      "pedigreeScore": 63,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021103": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 74,
+      "pedigreeScore": 84,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 50,
+        "rides": 381
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021104": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 84,
+      "pedigreeScore": 91,
+      "jockeyScore": 185,
+      "jockeyStats": {
+        "wins": 163,
+        "places": 259,
+        "rides": 562
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021105": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 98,
+      "pedigreeScore": 94,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021106": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 52,
+      "pedigreeScore": 68,
+      "jockeyScore": 49,
+      "jockeyStats": {
+        "wins": 52,
+        "places": 108,
+        "rides": 752
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021107": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 49,
+      "pedigreeScore": 59,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021108": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 66,
+      "pedigreeScore": 69,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 72,
+        "places": 133,
+        "rides": 533
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021109": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 62,
+      "pedigreeScore": 54,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021110": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 82,
+      "pedigreeScore": 83,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 79,
+        "places": 130,
+        "rides": 560
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021111": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 98,
+      "pedigreeScore": 96,
+      "jockeyScore": 95,
+      "jockeyStats": {
+        "wins": 80,
+        "places": 180,
+        "rides": 618
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021112": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 89,
+      "pedigreeScore": 80,
+      "jockeyScore": 147,
+      "jockeyStats": {
+        "wins": 101,
+        "places": 196,
+        "rides": 474
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021113": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 86,
+      "pedigreeScore": 95,
+      "jockeyScore": 105,
+      "jockeyStats": {
+        "wins": 93,
+        "places": 169,
+        "rides": 597
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021114": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 80,
+      "pedigreeScore": 69,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021115": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 96,
+      "pedigreeScore": 92,
+      "jockeyScore": 38,
+      "jockeyStats": {
+        "wins": 17,
+        "places": 44,
+        "rides": 355
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "704021116": {
-      "formScore": 65,
-      "pedigreeScore": 65,
-      "jockeyScore": null,
-      "jockeyStats": null,
+      "formScore": 87,
+      "pedigreeScore": 91,
+      "jockeyScore": 107,
+      "jockeyStats": {
+        "wins": 129,
+        "places": 222,
+        "rides": 791
+      },
       "modelVersion": "v2",
-      "computedAt": "2026-12-05T03:29:01.667Z"
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021201": {
+      "formScore": 78,
+      "pedigreeScore": 61,
+      "jockeyScore": 47,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 50,
+        "rides": 381
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021202": {
+      "formScore": 44,
+      "pedigreeScore": 67,
+      "jockeyScore": 22,
+      "jockeyStats": {
+        "wins": 8,
+        "places": 15,
+        "rides": 253
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021203": {
+      "formScore": 82,
+      "pedigreeScore": 87,
+      "jockeyScore": 185,
+      "jockeyStats": {
+        "wins": 163,
+        "places": 259,
+        "rides": 562
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021204": {
+      "formScore": 52,
+      "pedigreeScore": 59,
+      "jockeyScore": 46,
+      "jockeyStats": {
+        "wins": 24,
+        "places": 59,
+        "rides": 399
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021205": {
+      "formScore": 82,
+      "pedigreeScore": 79,
+      "jockeyScore": 8,
+      "jockeyStats": {
+        "wins": 1,
+        "places": 8,
+        "rides": 203
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021206": {
+      "formScore": 28,
+      "pedigreeScore": 25,
+      "jockeyScore": 39,
+      "jockeyStats": {
+        "wins": 26,
+        "places": 40,
+        "rides": 424
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021207": {
+      "formScore": 45,
+      "pedigreeScore": 55,
+      "jockeyScore": 90,
+      "jockeyStats": {
+        "wins": 70,
+        "places": 139,
+        "rides": 542
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021208": {
+      "formScore": 82,
+      "pedigreeScore": 78,
+      "jockeyScore": 147,
+      "jockeyStats": {
+        "wins": 101,
+        "places": 196,
+        "rides": 474
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021209": {
+      "formScore": 79,
+      "pedigreeScore": 71,
+      "jockeyScore": 65,
+      "jockeyStats": {
+        "wins": 53,
+        "places": 92,
+        "rides": 535
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021210": {
+      "formScore": 74,
+      "pedigreeScore": 76,
+      "jockeyScore": 140,
+      "jockeyStats": {
+        "wins": 22,
+        "places": 40,
+        "rides": 106
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021211": {
+      "formScore": 55,
+      "pedigreeScore": 48,
+      "jockeyScore": 29,
+      "jockeyStats": {
+        "wins": 13,
+        "places": 26,
+        "rides": 310
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021212": {
+      "formScore": 92,
+      "pedigreeScore": 95,
+      "jockeyScore": 120,
+      "jockeyStats": {
+        "wins": 133,
+        "places": 234,
+        "rides": 737
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021213": {
+      "formScore": 67,
+      "pedigreeScore": 67,
+      "jockeyScore": 105,
+      "jockeyStats": {
+        "wins": 93,
+        "places": 169,
+        "rides": 597
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021214": {
+      "formScore": 75,
+      "pedigreeScore": 82,
+      "jockeyScore": 25,
+      "jockeyStats": {
+        "wins": 11,
+        "places": 36,
+        "rides": 395
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021215": {
+      "formScore": 68,
+      "pedigreeScore": 72,
+      "jockeyScore": 31,
+      "jockeyStats": {
+        "wins": 28,
+        "places": 66,
+        "rides": 681
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
+    },
+    "704021216": {
+      "formScore": 69,
+      "pedigreeScore": 80,
+      "jockeyScore": 91,
+      "jockeyStats": {
+        "wins": 72,
+        "places": 133,
+        "rides": 533
+      },
+      "modelVersion": "v2",
+      "computedAt": "2026-12-06T02:59:27.166Z"
     },
     "804010101": {
       "formScore": 29,
